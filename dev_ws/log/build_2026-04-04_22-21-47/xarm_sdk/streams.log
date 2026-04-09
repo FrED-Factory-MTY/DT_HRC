@@ -1,0 +1,62 @@
+[0.043s] Invoking command in '/home/fernanda/dev_ws/build/xarm_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_sdk -- -j16 -l16
+[0.703s] [100%] Built target xarm_cxx_sdk
+[0.716s] Invoked command in '/home/fernanda/dev_ws/build/xarm_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_sdk -- -j16 -l16
+[0.732s] Invoking command in '/home/fernanda/dev_ws/build/xarm_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_sdk
+[0.757s] -- Install configuration: ""
+[0.761s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/environment/library_path.sh
+[0.762s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/environment/library_path.dsv
+[0.765s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include
+[0.770s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/serial
+[0.772s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/serial/impl
+[0.772s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/serial/impl/unix.h
+[0.772s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/serial/impl/win.h
+[0.773s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/serial/v8stdint.h
+[0.773s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/serial/serial.h
+[0.773s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm
+[0.773s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core
+[0.773s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/connect.h
+[0.774s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/report_data.h
+[0.774s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/xarm_config.h
+[0.774s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/debug
+[0.774s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/debug/debug_print.h
+[0.774s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/common
+[0.775s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/common/crc16.h
+[0.775s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/common/data_type.h
+[0.776s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/common/queue_memcpy.h
+[0.777s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/port
+[0.777s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/port/ser.h
+[0.777s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/port/socket.h
+[0.777s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/os
+[0.777s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/os/bak
+[0.777s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/os/bak/thread.h
+[0.777s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/os/network.h
+[0.777s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/instruction
+[0.778s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/instruction/uxbus_cmd.h
+[0.778s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/instruction/uxbus_cmd_ser.h
+[0.778s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/instruction/servo3_config.h
+[0.778s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/instruction/uxbus_cmd_config.h
+[0.778s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/core/instruction/uxbus_cmd_tcp.h
+[0.778s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/wrapper
+[0.778s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/wrapper/xarm_api.h
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/wrapper/common
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/wrapper/common/timer.h
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/cxx/include/xarm/wrapper/common/utils.h
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/lib/libxarm_cxx_sdk.so
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/ament_index/resource_index/package_run_dependencies/xarm_sdk
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/ament_index/resource_index/parent_prefix_path/xarm_sdk
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/environment/ament_prefix_path.sh
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/environment/ament_prefix_path.dsv
+[0.779s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/environment/path.sh
+[0.788s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/environment/path.dsv
+[0.788s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/local_setup.bash
+[0.788s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/local_setup.sh
+[0.788s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/local_setup.zsh
+[0.788s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/local_setup.dsv
+[0.788s] -- Installing: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.dsv
+[0.788s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/ament_index/resource_index/packages/xarm_sdk
+[0.789s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/cmake/ament_cmake_export_libraries-extras.cmake
+[0.789s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.789s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/cmake/xarm_sdkConfig.cmake
+[0.789s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/cmake/xarm_sdkConfig-version.cmake
+[0.789s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.xml
+[0.856s] Invoked command in '/home/fernanda/dev_ws/build/xarm_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_sdk

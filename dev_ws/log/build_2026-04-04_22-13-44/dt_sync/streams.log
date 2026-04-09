@@ -1,0 +1,22 @@
+[0.451s] Invoking command in '/home/fernanda/dev_ws/build/dt_sync': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/dt_sync -- -j16 -l16
+[0.821s] [100%] Built target dt_sync_node
+[0.857s] Invoked command in '/home/fernanda/dev_ws/build/dt_sync' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/dt_sync -- -j16 -l16
+[0.859s] Invoking command in '/home/fernanda/dev_ws/build/dt_sync': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/dt_sync
+[0.946s] -- Install configuration: ""
+[0.946s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/lib/dt_sync/dt_sync_node
+[0.946s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/package_run_dependencies/dt_sync
+[0.946s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/parent_prefix_path/dt_sync
+[0.946s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/ament_prefix_path.sh
+[0.946s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/ament_prefix_path.dsv
+[0.946s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/path.sh
+[0.946s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/path.dsv
+[0.947s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.bash
+[0.947s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.sh
+[0.947s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.zsh
+[0.947s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.dsv
+[0.947s] -- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/package.dsv
+[0.947s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/packages/dt_sync
+[0.947s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/cmake/dt_syncConfig.cmake
+[0.947s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/cmake/dt_syncConfig-version.cmake
+[0.947s] -- Up-to-date: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/package.xml
+[1.124s] Invoked command in '/home/fernanda/dev_ws/build/dt_sync' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/dt_sync

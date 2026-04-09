@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-2a4e989dd5cadb25d0c2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "xarm_hrc_msgs__py",
+					"jsonFile" : "directory-xarm_hrc_msgs__py-31813b99a14899fc206d.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/fernanda/dev_ws/build/xarm_hrc_msgs/xarm_hrc_msgs__py",
+					"targetIndexes" : 
+					[
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "xarm_hrc_msgs",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_xarm_hrc_msgs_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_xarm_hrc_msgs_egg-451d0d123afa3ab1f1c8.json",
+					"name" : "ament_cmake_python_build_xarm_hrc_msgs_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_xarm_hrc_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_xarm_hrc_msgs-20d3c3727015a9ee2698.json",
+					"name" : "ament_cmake_python_copy_xarm_hrc_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-f3dac0019837701eb8eb.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs-f927c824933c16936cdd.json",
+					"name" : "xarm_hrc_msgs",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__cpp-2feda07454c64c76a7aa.json",
+					"name" : "xarm_hrc_msgs__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "xarm_hrc_msgs__py::@aa1c60b64ee83524c11f",
+					"jsonFile" : "target-xarm_hrc_msgs__py-a14fdfd611cdd23ecedf.json",
+					"name" : "xarm_hrc_msgs__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_generator_c-998f9c6f1cef73ae8af2.json",
+					"name" : "xarm_hrc_msgs__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_generator_py-32fdc4e4d651e7b8bc83.json",
+					"name" : "xarm_hrc_msgs__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_c-71a9dd628747b7b3ae5e.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_c__pyext-4aa3c55b7e3c586b4ffc.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_cpp-4b45e4ecdbf80518041e.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_fastrtps_c-df92fe5b48423b5caf05.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_fastrtps_c__pyext-6f5b6327de753e3d38ef.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_fastrtps_cpp-9bb44e6507caf369decc.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_introspection_c-3b77956d06f0cb52145e.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_introspection_c__pyext-1df0e9eb850b5bb79166.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs__rosidl_typesupport_introspection_cpp-a2ecfd31e299fd1aeeaa.json",
+					"name" : "xarm_hrc_msgs__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "xarm_hrc_msgs_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-xarm_hrc_msgs_uninstall-8c20ce3389b3b06fcb4e.json",
+					"name" : "xarm_hrc_msgs_uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/fernanda/dev_ws/build/xarm_hrc_msgs",
+		"source" : "/home/fernanda/dev_ws/src/hrc_dt/xarm_hrc_msgs"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

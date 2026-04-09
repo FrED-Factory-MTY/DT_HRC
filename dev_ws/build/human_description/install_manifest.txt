@@ -1,0 +1,17 @@
+/home/fernanda/dev_ws/install/human_description/share/human_description/urdf/human.urdf.xacro
+/home/fernanda/dev_ws/install/human_description/share/human_description/urdf/human.urdf
+/home/fernanda/dev_ws/install/human_description/share/ament_index/resource_index/package_run_dependencies/human_description
+/home/fernanda/dev_ws/install/human_description/share/ament_index/resource_index/parent_prefix_path/human_description
+/home/fernanda/dev_ws/install/human_description/share/human_description/environment/ament_prefix_path.sh
+/home/fernanda/dev_ws/install/human_description/share/human_description/environment/ament_prefix_path.dsv
+/home/fernanda/dev_ws/install/human_description/share/human_description/environment/path.sh
+/home/fernanda/dev_ws/install/human_description/share/human_description/environment/path.dsv
+/home/fernanda/dev_ws/install/human_description/share/human_description/local_setup.bash
+/home/fernanda/dev_ws/install/human_description/share/human_description/local_setup.sh
+/home/fernanda/dev_ws/install/human_description/share/human_description/local_setup.zsh
+/home/fernanda/dev_ws/install/human_description/share/human_description/local_setup.dsv
+/home/fernanda/dev_ws/install/human_description/share/human_description/package.dsv
+/home/fernanda/dev_ws/install/human_description/share/ament_index/resource_index/packages/human_description
+/home/fernanda/dev_ws/install/human_description/share/human_description/cmake/human_descriptionConfig.cmake
+/home/fernanda/dev_ws/install/human_description/share/human_description/cmake/human_descriptionConfig-version.cmake
+/home/fernanda/dev_ws/install/human_description/share/human_description/package.xml

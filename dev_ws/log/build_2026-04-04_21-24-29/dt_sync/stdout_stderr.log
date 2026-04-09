@@ -1,0 +1,20 @@
+[35m[1mConsolidate compiler generated dependencies of target dt_sync_node[0m
+[100%] Built target dt_sync_node
+-- Install configuration: ""
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/lib/dt_sync/dt_sync_node
+-- Set runtime path of "/home/fernanda/dev_ws/install/dt_sync/lib/dt_sync/dt_sync_node" to ""
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/package_run_dependencies/dt_sync
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/parent_prefix_path/dt_sync
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/ament_prefix_path.sh
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/ament_prefix_path.dsv
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/path.sh
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/path.dsv
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.bash
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.sh
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.zsh
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.dsv
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/package.dsv
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/packages/dt_sync
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/cmake/dt_syncConfig.cmake
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/cmake/dt_syncConfig-version.cmake
+-- Installing: /home/fernanda/dev_ws/install/dt_sync/share/dt_sync/package.xml

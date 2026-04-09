@@ -1,0 +1,8 @@
+{
+  "package_name": "xarm_hrc_msgs",
+  "non_idl_tuples": [
+    "/home/fernanda/dev_ws/src/hrc_dt/xarm_hrc_msgs:msg/HumanSkeleton.msg",
+    "/home/fernanda/dev_ws/src/hrc_dt/xarm_hrc_msgs:msg/RiskLevel.msg",
+    "/home/fernanda/dev_ws/src/hrc_dt/xarm_hrc_msgs:msg/VelocityOverride.msg"
+  ]
+}

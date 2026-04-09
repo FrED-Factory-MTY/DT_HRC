@@ -1,0 +1,800 @@
+[0.081s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'xarm_api', 'xarm_controller', 'xarm_description', 'xarm_gazebo', 'xarm_msgs', 'xarm_moveit_config', 'xarm_planner', 'uf_ros_lib', 'xarm_sdk']
+[0.081s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['xarm_api', 'xarm_controller', 'xarm_description', 'xarm_gazebo', 'xarm_msgs', 'xarm_moveit_config', 'xarm_planner', 'uf_ros_lib', 'xarm_sdk'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7cc68b3531f0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7cc68b4d3d60>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7cc68b4d3d60>>, mixin_verb=('build',))
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.187s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.187s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/fernanda/dev_ws'
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.187s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.188s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.195s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extension 'ros'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extensions ['cmake', 'python']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extension 'cmake'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extension 'python'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extensions ['python_setup_py']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2) by extension 'python_setup_py'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extensions ['ignore', 'ignore_ament_install']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extension 'ignore'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extension 'ignore_ament_install'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extensions ['colcon_pkg']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extension 'colcon_pkg'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extensions ['colcon_meta']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extension 'colcon_meta'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extensions ['ros']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extension 'ros'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extensions ['cmake', 'python']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extension 'cmake'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extension 'python'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extensions ['python_setup_py']
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo) by extension 'python_setup_py'
+[0.196s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extension 'ignore'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extension 'ignore_ament_install'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extensions ['colcon_pkg']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extension 'colcon_pkg'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extensions ['colcon_meta']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extension 'colcon_meta'
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extensions ['ros']
+[0.197s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/demo/mbot_demo) by extension 'ros'
+[0.204s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/demo/mbot_demo' with type 'ros.ament_cmake' and name 'mbot_demo'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extension 'ignore_ament_install'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extensions ['colcon_pkg']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extension 'colcon_pkg'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extensions ['colcon_meta']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extension 'colcon_meta'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extensions ['ros']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extension 'ros'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extensions ['cmake', 'python']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extension 'cmake'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extension 'python'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extensions ['python_setup_py']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty) by extension 'python_setup_py'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extensions ['ignore', 'ignore_ament_install']
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'ignore'
+[0.204s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extensions ['ros']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'ros'
+[0.205s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/thirdparty/realsense_gazebo_plugin' with type 'ros.ament_cmake' and name 'realsense_gazebo_plugin'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extensions ['ignore', 'ignore_ament_install']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extension 'ignore'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extension 'ignore_ament_install'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extensions ['colcon_pkg']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extension 'colcon_pkg'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extensions ['colcon_meta']
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extension 'colcon_meta'
+[0.205s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/uf_ros_lib) by extension 'ros'
+[0.206s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/uf_ros_lib' with type 'ros.ament_python' and name 'uf_ros_lib'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extensions ['ignore', 'ignore_ament_install']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extension 'ignore'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extension 'ignore_ament_install'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extensions ['colcon_pkg']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extension 'colcon_pkg'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extensions ['colcon_meta']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extension 'colcon_meta'
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extensions ['ros']
+[0.206s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_api) by extension 'ros'
+[0.207s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_api' with type 'ros.ament_cmake' and name 'xarm_api'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extension 'ignore'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extension 'ignore_ament_install'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extensions ['colcon_pkg']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extension 'colcon_pkg'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extensions ['colcon_meta']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extension 'colcon_meta'
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extensions ['ros']
+[0.207s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_controller) by extension 'ros'
+[0.208s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_controller' with type 'ros.ament_cmake' and name 'xarm_controller'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extension 'ignore'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extension 'ignore_ament_install'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extensions ['colcon_pkg']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extension 'colcon_pkg'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extensions ['colcon_meta']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extension 'colcon_meta'
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extensions ['ros']
+[0.208s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_description) by extension 'ros'
+[0.209s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_description' with type 'ros.ament_cmake' and name 'xarm_description'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extension 'ignore'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extension 'ignore_ament_install'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extensions ['colcon_pkg']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extension 'colcon_pkg'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extensions ['colcon_meta']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extension 'colcon_meta'
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extensions ['ros']
+[0.209s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_gazebo) by extension 'ros'
+[0.209s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_gazebo' with type 'ros.ament_cmake' and name 'xarm_gazebo'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extension 'colcon_pkg'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extensions ['colcon_meta']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extension 'colcon_meta'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extensions ['ros']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_config) by extension 'ros'
+[0.210s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_moveit_config' with type 'ros.ament_cmake' and name 'xarm_moveit_config'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extensions ['ignore', 'ignore_ament_install']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extension 'ignore'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extension 'ignore_ament_install'
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extensions ['colcon_pkg']
+[0.210s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extension 'colcon_pkg'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extensions ['colcon_meta']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extension 'colcon_meta'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extensions ['ros']
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_moveit_servo) by extension 'ros'
+[0.211s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_moveit_servo' with type 'ros.ament_cmake' and name 'xarm_moveit_servo'
+[0.211s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_msgs) by extension 'ros'
+[0.212s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_msgs' with type 'ros.ament_cmake' and name 'xarm_msgs'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extension 'ignore'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extension 'ignore_ament_install'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extensions ['colcon_pkg']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extension 'colcon_pkg'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extensions ['colcon_meta']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extension 'colcon_meta'
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extensions ['ros']
+[0.212s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_planner) by extension 'ros'
+[0.213s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_planner' with type 'ros.ament_cmake' and name 'xarm_planner'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_sdk) by extension 'ros'
+[0.214s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_sdk' with type 'ros.ament_cmake' and name 'xarm_sdk'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extension 'ignore'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extension 'ignore_ament_install'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extensions ['colcon_pkg']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extension 'colcon_pkg'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extensions ['colcon_meta']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extension 'colcon_meta'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extensions ['ros']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extension 'ros'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extensions ['cmake', 'python']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extension 'cmake'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extension 'python'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extensions ['python_setup_py']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision) by extension 'python_setup_py'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extensions ['ignore', 'ignore_ament_install']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'ignore'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'ignore_ament_install'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extensions ['colcon_pkg']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'colcon_pkg'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extensions ['colcon_meta']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'colcon_meta'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extensions ['ros']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'ros'
+[0.215s] DEBUG:colcon.colcon_core.package_identification:Package 'src/xarm_ros2/xarm_vision/d435i_xarm_setup' with type 'ros.ament_cmake' and name 'd435i_xarm_setup'
+[0.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.215s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.231s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'mbot_demo' in 'src/xarm_ros2/demo/mbot_demo'
+[0.231s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'realsense_gazebo_plugin' in 'src/xarm_ros2/thirdparty/realsense_gazebo_plugin'
+[0.231s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'd435i_xarm_setup' in 'src/xarm_ros2/xarm_vision/d435i_xarm_setup'
+[0.231s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'xarm_moveit_servo' in 'src/xarm_ros2/xarm_moveit_servo'
+[0.232s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.232s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.233s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/fernanda/ws_moveit2/install
+[0.233s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/fernanda/vodom_ws/install
+[0.234s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 382 installed packages in /opt/ros/humble
+[0.235s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'cmake_target' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'cmake_clean_cache' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'cmake_clean_first' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'cmake_force_configure' from command line to 'False'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'ament_cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'catkin_cmake_args' from command line to 'None'
+[0.263s] Level 5:colcon.colcon_core.verb:set package 'uf_ros_lib' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.263s] DEBUG:colcon.colcon_core.verb:Building package 'uf_ros_lib' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/uf_ros_lib', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/uf_ros_lib', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib', 'symlink_install': False, 'test_result_base': None}
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'cmake_target' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.264s] DEBUG:colcon.colcon_core.verb:Building package 'xarm_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/xarm_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/xarm_description', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/xarm_description', 'symlink_install': False, 'test_result_base': None}
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'cmake_target' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.264s] DEBUG:colcon.colcon_core.verb:Building package 'xarm_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/xarm_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/xarm_msgs', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs', 'symlink_install': False, 'test_result_base': None}
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'cmake_target' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'cmake_clean_cache' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'cmake_clean_first' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'cmake_force_configure' from command line to 'False'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'ament_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'catkin_cmake_args' from command line to 'None'
+[0.264s] Level 5:colcon.colcon_core.verb:set package 'xarm_sdk' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.265s] DEBUG:colcon.colcon_core.verb:Building package 'xarm_sdk' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/xarm_sdk', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/xarm_sdk', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk', 'symlink_install': False, 'test_result_base': None}
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'cmake_target' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'cmake_clean_cache' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'cmake_clean_first' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'cmake_force_configure' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'ament_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'catkin_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_api' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.265s] DEBUG:colcon.colcon_core.verb:Building package 'xarm_api' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/xarm_api', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/xarm_api', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/xarm_api', 'symlink_install': False, 'test_result_base': None}
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'cmake_target' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'cmake_clean_cache' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'cmake_clean_first' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'cmake_force_configure' from command line to 'False'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'ament_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'catkin_cmake_args' from command line to 'None'
+[0.265s] Level 5:colcon.colcon_core.verb:set package 'xarm_controller' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.265s] DEBUG:colcon.colcon_core.verb:Building package 'xarm_controller' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/xarm_controller', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/xarm_controller', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller', 'symlink_install': False, 'test_result_base': None}
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.266s] DEBUG:colcon.colcon_core.verb:Building package 'xarm_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/xarm_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/xarm_gazebo', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'cmake_target' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'cmake_clean_cache' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'cmake_clean_first' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'cmake_force_configure' from command line to 'False'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'ament_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'catkin_cmake_args' from command line to 'None'
+[0.266s] Level 5:colcon.colcon_core.verb:set package 'xarm_moveit_config' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.266s] DEBUG:colcon.colcon_core.verb:Building package 'xarm_moveit_config' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/xarm_moveit_config', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/xarm_moveit_config', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config', 'symlink_install': False, 'test_result_base': None}
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'cmake_target' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'cmake_clean_cache' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'cmake_clean_first' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'cmake_force_configure' from command line to 'False'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'ament_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'catkin_cmake_args' from command line to 'None'
+[0.267s] Level 5:colcon.colcon_core.verb:set package 'xarm_planner' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.267s] DEBUG:colcon.colcon_core.verb:Building package 'xarm_planner' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fernanda/dev_ws/build/xarm_planner', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fernanda/dev_ws/install/xarm_planner', 'merge_install': False, 'path': '/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner', 'symlink_install': False, 'test_result_base': None}
+[0.267s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.268s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.269s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_description' with build type 'ament_cmake'
+[0.269s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_description'
+[0.270s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.270s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.270s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.273s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs' with build type 'ament_cmake'
+[0.273s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs'
+[0.273s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.273s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.275s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk' with build type 'ament_cmake'
+[0.275s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk'
+[0.275s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.275s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.277s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib' with build type 'ament_python'
+[0.277s] Level 1:colcon.colcon_core.shell:create_environment_hook('uf_ros_lib', 'ament_prefix_path')
+[0.277s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/hook/ament_prefix_path.ps1'
+[0.278s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/hook/ament_prefix_path.dsv'
+[0.278s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/hook/ament_prefix_path.sh'
+[0.278s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.278s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.283s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_description -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_description
+[0.284s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_msgs
+[0.286s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_sdk
+[0.473s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib'
+[0.473s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.473s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.736s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_description -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_description
+[0.737s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_description -- -j16 -l16
+[0.748s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_sdk
+[0.749s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_sdk -- -j16 -l16
+[0.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib': PYTHONPATH=/home/fernanda/dev_ws/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/uf_ros_lib build --build-base /home/fernanda/dev_ws/build/uf_ros_lib/build install --record /home/fernanda/dev_ws/build/uf_ros_lib/install.log --single-version-externally-managed install_data
+[0.763s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_description -- -j16 -l16
+[0.770s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_description
+[0.851s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_description)
+[0.852s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_description
+[0.860s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description' for CMake module files
+[0.861s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description' for CMake config files
+[0.863s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_description', 'cmake_prefix_path')
+[0.863s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/hook/cmake_prefix_path.ps1'
+[0.867s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/hook/cmake_prefix_path.dsv'
+[0.867s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/hook/cmake_prefix_path.sh'
+[0.872s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description/bin'
+[0.872s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description/lib/pkgconfig/xarm_description.pc'
+[0.873s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description/lib/python3.10/site-packages'
+[0.873s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description/bin'
+[0.874s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.ps1'
+[0.875s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.dsv'
+[0.876s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.sh'
+[0.884s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.bash'
+[0.885s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.zsh'
+[0.887s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_description/share/colcon-core/packages/xarm_description)
+[0.887s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_description)
+[0.888s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description' for CMake module files
+[0.892s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description' for CMake config files
+[0.893s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_description', 'cmake_prefix_path')
+[0.894s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/hook/cmake_prefix_path.ps1'
+[0.894s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/hook/cmake_prefix_path.dsv'
+[0.898s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/hook/cmake_prefix_path.sh'
+[0.899s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description/bin'
+[0.899s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description/lib/pkgconfig/xarm_description.pc'
+[0.900s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description/lib/python3.10/site-packages'
+[0.905s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_description/bin'
+[0.906s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.ps1'
+[0.907s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.dsv'
+[0.908s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.sh'
+[0.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.bash'
+[0.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_description/share/xarm_description/package.zsh'
+[0.917s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_description/share/colcon-core/packages/xarm_description)
+[1.355s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/uf_ros_lib' for CMake module files
+[1.356s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/uf_ros_lib' for CMake config files
+[1.356s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/uf_ros_lib/lib'
+[1.362s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib' returned '0': PYTHONPATH=/home/fernanda/dev_ws/build/uf_ros_lib/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/uf_ros_lib build --build-base /home/fernanda/dev_ws/build/uf_ros_lib/build install --record /home/fernanda/dev_ws/build/uf_ros_lib/install.log --single-version-externally-managed install_data
+[1.362s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/uf_ros_lib/bin'
+[1.362s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/uf_ros_lib/lib/pkgconfig/uf_ros_lib.pc'
+[1.362s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages'
+[1.362s] Level 1:colcon.colcon_core.shell:create_environment_hook('uf_ros_lib', 'pythonpath')
+[1.363s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/hook/pythonpath.ps1'
+[1.363s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/hook/pythonpath.dsv'
+[1.365s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/hook/pythonpath.sh'
+[1.370s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/uf_ros_lib/bin'
+[1.370s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(uf_ros_lib)
+[1.370s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/package.ps1'
+[1.376s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/package.dsv'
+[1.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/package.sh'
+[1.378s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/package.bash'
+[1.378s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/uf_ros_lib/share/uf_ros_lib/package.zsh'
+[1.383s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/uf_ros_lib/share/colcon-core/packages/uf_ros_lib)
+[3.179s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_msgs
+[3.180s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_msgs -- -j16 -l16
+[4.072s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_sdk -- -j16 -l16
+[4.073s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_sdk': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_sdk
+[4.084s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_sdk)
+[4.084s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk' for CMake module files
+[4.084s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_sdk' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_sdk
+[4.084s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk' for CMake config files
+[4.085s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_sdk', 'cmake_prefix_path')
+[4.085s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/cmake_prefix_path.ps1'
+[4.085s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/cmake_prefix_path.dsv'
+[4.086s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/cmake_prefix_path.sh'
+[4.086s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/lib'
+[4.086s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_sdk', 'ld_library_path_lib')
+[4.086s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/ld_library_path_lib.ps1'
+[4.086s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/ld_library_path_lib.dsv'
+[4.086s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/ld_library_path_lib.sh'
+[4.087s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/bin'
+[4.087s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/lib/pkgconfig/xarm_sdk.pc'
+[4.087s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/lib/python3.10/site-packages'
+[4.087s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/bin'
+[4.087s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.ps1'
+[4.088s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.dsv'
+[4.088s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.sh'
+[4.088s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.bash'
+[4.088s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.zsh'
+[4.088s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_sdk/share/colcon-core/packages/xarm_sdk)
+[4.089s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_sdk)
+[4.089s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk' for CMake module files
+[4.089s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk' for CMake config files
+[4.090s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_sdk', 'cmake_prefix_path')
+[4.090s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/cmake_prefix_path.ps1'
+[4.090s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/cmake_prefix_path.dsv'
+[4.090s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/cmake_prefix_path.sh'
+[4.090s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/lib'
+[4.090s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_sdk', 'ld_library_path_lib')
+[4.091s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/ld_library_path_lib.ps1'
+[4.091s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/ld_library_path_lib.dsv'
+[4.091s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/hook/ld_library_path_lib.sh'
+[4.092s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/bin'
+[4.092s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/lib/pkgconfig/xarm_sdk.pc'
+[4.092s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/lib/python3.10/site-packages'
+[4.092s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_sdk/bin'
+[4.092s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.ps1'
+[4.093s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.dsv'
+[4.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.sh'
+[4.093s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.bash'
+[4.094s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_sdk/share/xarm_sdk/package.zsh'
+[4.094s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_sdk/share/colcon-core/packages/xarm_sdk)
+[31.920s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_msgs -- -j16 -l16
+[31.925s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_msgs
+[32.127s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_msgs)
+[32.127s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs' for CMake module files
+[32.127s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_msgs
+[32.128s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs' for CMake config files
+[32.129s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_msgs', 'cmake_prefix_path')
+[32.129s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/cmake_prefix_path.ps1'
+[32.129s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/cmake_prefix_path.dsv'
+[32.129s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/cmake_prefix_path.sh'
+[32.130s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/lib'
+[32.130s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_msgs', 'ld_library_path_lib')
+[32.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/ld_library_path_lib.ps1'
+[32.130s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/ld_library_path_lib.dsv'
+[32.130s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/ld_library_path_lib.sh'
+[32.131s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/bin'
+[32.131s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/lib/pkgconfig/xarm_msgs.pc'
+[32.131s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/lib/python3.10/site-packages'
+[32.131s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/bin'
+[32.131s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.ps1'
+[32.132s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.dsv'
+[32.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.sh'
+[32.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.bash'
+[32.132s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.zsh'
+[32.132s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_msgs/share/colcon-core/packages/xarm_msgs)
+[32.133s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_msgs)
+[32.133s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs' for CMake module files
+[32.133s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs' for CMake config files
+[32.134s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_msgs', 'cmake_prefix_path')
+[32.134s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/cmake_prefix_path.ps1'
+[32.135s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/cmake_prefix_path.dsv'
+[32.135s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/cmake_prefix_path.sh'
+[32.135s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/lib'
+[32.135s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_msgs', 'ld_library_path_lib')
+[32.135s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/ld_library_path_lib.ps1'
+[32.135s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/ld_library_path_lib.dsv'
+[32.136s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/hook/ld_library_path_lib.sh'
+[32.136s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/bin'
+[32.136s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/lib/pkgconfig/xarm_msgs.pc'
+[32.136s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/lib/python3.10/site-packages'
+[32.136s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_msgs/bin'
+[32.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.ps1'
+[32.137s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.dsv'
+[32.137s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.sh'
+[32.137s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.bash'
+[32.137s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/package.zsh'
+[32.138s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_msgs/share/colcon-core/packages/xarm_msgs)
+[32.138s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_api' with build type 'ament_cmake'
+[32.138s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_api'
+[32.138s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[32.138s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[32.146s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_api': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_api -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_api
+[34.217s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_api' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_api -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_api
+[34.218s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_api': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_api -- -j16 -l16
+[64.498s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_api' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_api -- -j16 -l16
+[64.499s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_api': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_api
+[64.633s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_api)
+[64.633s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api' for CMake module files
+[64.633s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_api' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_api
+[64.633s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api' for CMake config files
+[64.634s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_api', 'cmake_prefix_path')
+[64.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/cmake_prefix_path.ps1'
+[64.634s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/cmake_prefix_path.dsv'
+[64.634s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/cmake_prefix_path.sh'
+[64.635s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/lib'
+[64.635s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_api', 'ld_library_path_lib')
+[64.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/ld_library_path_lib.ps1'
+[64.635s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/ld_library_path_lib.dsv'
+[64.635s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/ld_library_path_lib.sh'
+[64.635s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/bin'
+[64.635s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/lib/pkgconfig/xarm_api.pc'
+[64.636s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/lib/python3.10/site-packages'
+[64.636s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/bin'
+[64.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.ps1'
+[64.636s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.dsv'
+[64.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.sh'
+[64.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.bash'
+[64.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.zsh'
+[64.637s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_api/share/colcon-core/packages/xarm_api)
+[64.637s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_api)
+[64.637s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api' for CMake module files
+[64.638s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api' for CMake config files
+[64.638s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_api', 'cmake_prefix_path')
+[64.638s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/cmake_prefix_path.ps1'
+[64.638s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/cmake_prefix_path.dsv'
+[64.638s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/cmake_prefix_path.sh'
+[64.639s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/lib'
+[64.639s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_api', 'ld_library_path_lib')
+[64.639s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/ld_library_path_lib.ps1'
+[64.639s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/ld_library_path_lib.dsv'
+[64.639s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/hook/ld_library_path_lib.sh'
+[64.639s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/bin'
+[64.639s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/lib/pkgconfig/xarm_api.pc'
+[64.640s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/lib/python3.10/site-packages'
+[64.640s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_api/bin'
+[64.640s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.ps1'
+[64.640s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.dsv'
+[64.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.sh'
+[64.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.bash'
+[64.641s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.zsh'
+[64.641s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_api/share/colcon-core/packages/xarm_api)
+[64.641s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller' with build type 'ament_cmake'
+[64.641s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller'
+[64.642s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[64.642s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[64.651s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_controller': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_controller -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_controller
+[66.917s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_controller' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_controller -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_controller
+[66.918s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_controller': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_controller -- -j16 -l16
+[73.466s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_controller' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_controller -- -j16 -l16
+[73.467s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_controller': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_controller
+[73.479s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_controller)
+[73.479s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller' for CMake module files
+[73.479s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_controller' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_controller
+[73.479s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller' for CMake config files
+[73.479s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_controller', 'cmake_prefix_path')
+[73.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/cmake_prefix_path.ps1'
+[73.480s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/cmake_prefix_path.dsv'
+[73.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/cmake_prefix_path.sh'
+[73.480s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/lib'
+[73.480s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_controller', 'ld_library_path_lib')
+[73.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/ld_library_path_lib.ps1'
+[73.481s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/ld_library_path_lib.dsv'
+[73.481s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/ld_library_path_lib.sh'
+[73.481s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/bin'
+[73.481s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/lib/pkgconfig/xarm_controller.pc'
+[73.481s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/lib/python3.10/site-packages'
+[73.482s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/bin'
+[73.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.ps1'
+[73.482s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.dsv'
+[73.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.sh'
+[73.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.bash'
+[73.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.zsh'
+[73.483s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_controller/share/colcon-core/packages/xarm_controller)
+[73.483s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_controller)
+[73.483s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller' for CMake module files
+[73.484s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller' for CMake config files
+[73.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_controller', 'cmake_prefix_path')
+[73.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/cmake_prefix_path.ps1'
+[73.484s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/cmake_prefix_path.dsv'
+[73.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/cmake_prefix_path.sh'
+[73.485s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/lib'
+[73.485s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_controller', 'ld_library_path_lib')
+[73.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/ld_library_path_lib.ps1'
+[73.485s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/ld_library_path_lib.dsv'
+[73.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/hook/ld_library_path_lib.sh'
+[73.485s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/bin'
+[73.485s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/lib/pkgconfig/xarm_controller.pc'
+[73.486s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/lib/python3.10/site-packages'
+[73.486s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_controller/bin'
+[73.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.ps1'
+[73.486s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.dsv'
+[73.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.sh'
+[73.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.bash'
+[73.487s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_controller/share/xarm_controller/package.zsh'
+[73.487s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_controller/share/colcon-core/packages/xarm_controller)
+[73.487s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo' with build type 'ament_cmake'
+[73.487s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo'
+[73.488s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[73.488s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[73.498s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_gazebo': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_gazebo
+[78.130s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_gazebo' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_gazebo
+[78.131s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_gazebo': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_gazebo -- -j16 -l16
+[86.416s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_gazebo' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_gazebo -- -j16 -l16
+[86.417s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_gazebo': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_gazebo
+[86.429s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_gazebo)
+[86.430s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_gazebo' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_gazebo
+[86.430s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo' for CMake module files
+[86.430s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo' for CMake config files
+[86.430s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_gazebo', 'cmake_prefix_path')
+[86.430s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/cmake_prefix_path.ps1'
+[86.431s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/cmake_prefix_path.dsv'
+[86.431s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/cmake_prefix_path.sh'
+[86.431s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/lib'
+[86.431s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_gazebo', 'ld_library_path_lib')
+[86.431s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/ld_library_path_lib.ps1'
+[86.432s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/ld_library_path_lib.dsv'
+[86.432s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/ld_library_path_lib.sh'
+[86.432s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/bin'
+[86.432s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/lib/pkgconfig/xarm_gazebo.pc'
+[86.432s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/lib/python3.10/site-packages'
+[86.432s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/bin'
+[86.432s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.ps1'
+[86.433s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.dsv'
+[86.433s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.sh'
+[86.433s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.bash'
+[86.433s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.zsh'
+[86.434s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_gazebo/share/colcon-core/packages/xarm_gazebo)
+[86.434s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_gazebo)
+[86.434s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo' for CMake module files
+[86.434s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo' for CMake config files
+[86.434s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_gazebo', 'cmake_prefix_path')
+[86.434s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/cmake_prefix_path.ps1'
+[86.435s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/cmake_prefix_path.dsv'
+[86.435s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/cmake_prefix_path.sh'
+[86.435s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/lib'
+[86.435s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_gazebo', 'ld_library_path_lib')
+[86.435s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/ld_library_path_lib.ps1'
+[86.436s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/ld_library_path_lib.dsv'
+[86.436s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/hook/ld_library_path_lib.sh'
+[86.436s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/bin'
+[86.436s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/lib/pkgconfig/xarm_gazebo.pc'
+[86.436s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/lib/python3.10/site-packages'
+[86.436s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_gazebo/bin'
+[86.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.ps1'
+[86.437s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.dsv'
+[86.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.sh'
+[86.437s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.bash'
+[86.438s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_gazebo/share/xarm_gazebo/package.zsh'
+[86.438s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_gazebo/share/colcon-core/packages/xarm_gazebo)
+[86.438s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config' with build type 'ament_cmake'
+[86.438s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config'
+[86.438s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[86.438s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[86.451s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_moveit_config': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_moveit_config
+[87.719s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_moveit_config
+[87.720s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_moveit_config': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_moveit_config -- -j16 -l16
+[87.827s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_moveit_config -- -j16 -l16
+[87.831s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_moveit_config': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_moveit_config
+[87.865s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_moveit_config)
+[87.865s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config' for CMake module files
+[87.865s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_moveit_config' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_moveit_config
+[87.865s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config' for CMake config files
+[87.866s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_moveit_config', 'cmake_prefix_path')
+[87.866s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/hook/cmake_prefix_path.ps1'
+[87.866s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/hook/cmake_prefix_path.dsv'
+[87.866s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/hook/cmake_prefix_path.sh'
+[87.867s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config/bin'
+[87.867s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config/lib/pkgconfig/xarm_moveit_config.pc'
+[87.867s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config/lib/python3.10/site-packages'
+[87.867s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config/bin'
+[87.867s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.ps1'
+[87.867s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.dsv'
+[87.868s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.sh'
+[87.868s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.bash'
+[87.868s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.zsh'
+[87.868s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_moveit_config/share/colcon-core/packages/xarm_moveit_config)
+[87.868s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_moveit_config)
+[87.868s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config' for CMake module files
+[87.869s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config' for CMake config files
+[87.869s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_moveit_config', 'cmake_prefix_path')
+[87.869s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/hook/cmake_prefix_path.ps1'
+[87.869s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/hook/cmake_prefix_path.dsv'
+[87.869s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/hook/cmake_prefix_path.sh'
+[87.870s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config/bin'
+[87.870s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config/lib/pkgconfig/xarm_moveit_config.pc'
+[87.870s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config/lib/python3.10/site-packages'
+[87.870s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_moveit_config/bin'
+[87.870s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.ps1'
+[87.870s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.dsv'
+[87.871s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.sh'
+[87.871s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.bash'
+[87.871s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_moveit_config/share/xarm_moveit_config/package.zsh'
+[87.871s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_moveit_config/share/colcon-core/packages/xarm_moveit_config)
+[87.872s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner' with build type 'ament_cmake'
+[87.872s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner'
+[87.872s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[87.872s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[87.884s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_planner': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_planner -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_planner
+[90.083s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_planner -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_planner
+[90.084s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_planner': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_planner -- -j16 -l16
+[103.861s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_planner -- -j16 -l16
+[103.862s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fernanda/dev_ws/build/xarm_planner': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_planner
+[103.882s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_planner)
+[103.882s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner' for CMake module files
+[103.883s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fernanda/dev_ws/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_planner
+[103.883s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner' for CMake config files
+[103.883s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_planner', 'cmake_prefix_path')
+[103.883s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/cmake_prefix_path.ps1'
+[103.883s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/cmake_prefix_path.dsv'
+[103.884s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/cmake_prefix_path.sh'
+[103.884s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/lib'
+[103.884s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_planner', 'ld_library_path_lib')
+[103.884s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/ld_library_path_lib.ps1'
+[103.884s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/ld_library_path_lib.dsv'
+[103.884s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/ld_library_path_lib.sh'
+[103.885s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/bin'
+[103.885s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/lib/pkgconfig/xarm_planner.pc'
+[103.885s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/lib/python3.10/site-packages'
+[103.885s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/bin'
+[103.885s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.ps1'
+[103.886s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.dsv'
+[103.886s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.sh'
+[103.886s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.bash'
+[103.886s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.zsh'
+[103.886s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_planner/share/colcon-core/packages/xarm_planner)
+[103.887s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(xarm_planner)
+[103.887s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner' for CMake module files
+[103.887s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner' for CMake config files
+[103.887s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_planner', 'cmake_prefix_path')
+[103.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/cmake_prefix_path.ps1'
+[103.888s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/cmake_prefix_path.dsv'
+[103.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/cmake_prefix_path.sh'
+[103.888s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/lib'
+[103.888s] Level 1:colcon.colcon_core.shell:create_environment_hook('xarm_planner', 'ld_library_path_lib')
+[103.889s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/ld_library_path_lib.ps1'
+[103.889s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/ld_library_path_lib.dsv'
+[103.889s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/hook/ld_library_path_lib.sh'
+[103.889s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/bin'
+[103.889s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/lib/pkgconfig/xarm_planner.pc'
+[103.889s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/lib/python3.10/site-packages'
+[103.890s] Level 1:colcon.colcon_core.environment:checking '/home/fernanda/dev_ws/install/xarm_planner/bin'
+[103.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.ps1'
+[103.890s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.dsv'
+[103.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.sh'
+[103.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.bash'
+[103.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.zsh'
+[103.891s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fernanda/dev_ws/install/xarm_planner/share/colcon-core/packages/xarm_planner)
+[103.891s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[103.891s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[103.891s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[103.891s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[103.895s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[103.895s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[103.895s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[103.902s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[103.902s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fernanda/dev_ws/install/local_setup.ps1'
+[103.903s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/fernanda/dev_ws/install/_local_setup_util_ps1.py'
+[103.903s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fernanda/dev_ws/install/setup.ps1'
+[103.904s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fernanda/dev_ws/install/local_setup.sh'
+[103.904s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/fernanda/dev_ws/install/_local_setup_util_sh.py'
+[103.905s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fernanda/dev_ws/install/setup.sh'
+[103.905s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fernanda/dev_ws/install/local_setup.bash'
+[103.906s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fernanda/dev_ws/install/setup.bash'
+[103.906s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fernanda/dev_ws/install/local_setup.zsh'
+[103.906s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fernanda/dev_ws/install/setup.zsh'

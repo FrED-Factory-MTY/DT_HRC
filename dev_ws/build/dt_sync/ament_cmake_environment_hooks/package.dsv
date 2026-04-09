@@ -1,0 +1,4 @@
+source;share/dt_sync/local_setup.bash
+source;share/dt_sync/local_setup.dsv
+source;share/dt_sync/local_setup.sh
+source;share/dt_sync/local_setup.zsh

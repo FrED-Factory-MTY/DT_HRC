@@ -1,0 +1,9 @@
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/uninstall.dir
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/hri_launch_uninstall.dir
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/test.dir
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/edit_cache.dir
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/rebuild_cache.dir
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/list_install_components.dir
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/install.dir
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/install/local.dir
+/home/fernanda/dev_ws/build/hri_launch/CMakeFiles/install/strip.dir

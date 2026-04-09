@@ -1,0 +1,17 @@
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/launch/perception_only.launch.py
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/launch/DT_launch.py
+/home/fernanda/dev_ws/install/hri_launch/share/ament_index/resource_index/package_run_dependencies/hri_launch
+/home/fernanda/dev_ws/install/hri_launch/share/ament_index/resource_index/parent_prefix_path/hri_launch
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/environment/ament_prefix_path.sh
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/environment/ament_prefix_path.dsv
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/environment/path.sh
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/environment/path.dsv
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/local_setup.bash
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/local_setup.sh
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/local_setup.zsh
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/local_setup.dsv
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/package.dsv
+/home/fernanda/dev_ws/install/hri_launch/share/ament_index/resource_index/packages/hri_launch
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/cmake/hri_launchConfig.cmake
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/cmake/hri_launchConfig-version.cmake
+/home/fernanda/dev_ws/install/hri_launch/share/hri_launch/package.xml

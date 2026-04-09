@@ -1,0 +1,2 @@
+Invoking command in '/home/fernanda/dev_ws/build/human_description': /usr/bin/cmake /home/fernanda/dev_ws/src/hrc_dt/human_description -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/human_description
+Invoked command in '/home/fernanda/dev_ws/build/human_description' returned '1': /usr/bin/cmake /home/fernanda/dev_ws/src/hrc_dt/human_description -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/human_description

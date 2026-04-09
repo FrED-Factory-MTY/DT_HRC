@@ -1,0 +1,3 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/dt_sync_node.dir/src/dt_sync_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable dt_sync_node[0m
+[100%] Built target dt_sync_node

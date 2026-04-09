@@ -1,0 +1,4 @@
+[0.017s] Invoking command in '/home/fernanda/dev_ws/build/dt_sync': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/dt_sync -- -j16 -l16
+[0.216s] [ 50%] [32mBuilding CXX object CMakeFiles/dt_sync_node.dir/src/dt_sync_node.cpp.o[0m
+[5.707s] [100%] [32m[1mLinking CXX executable dt_sync_node[0m
+[5.980s] [100%] Built target dt_sync_node

@@ -1,0 +1,184 @@
+[0.454s] Invoking command in '/home/fernanda/dev_ws/build/xarm_hrc_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_hrc_msgs -- -j16 -l16
+[0.825s] [  2%] Built target xarm_hrc_msgs__cpp
+[0.825s] [ 12%] Built target xarm_hrc_msgs__rosidl_generator_c
+[0.826s] [ 12%] Built target ament_cmake_python_copy_xarm_hrc_msgs
+[0.826s] [ 23%] Built target xarm_hrc_msgs__rosidl_typesupport_cpp
+[0.826s] [ 34%] Built target xarm_hrc_msgs__rosidl_typesupport_introspection_cpp
+[0.826s] [ 44%] Built target xarm_hrc_msgs__rosidl_typesupport_introspection_c
+[0.826s] [ 61%] Built target xarm_hrc_msgs__rosidl_typesupport_c
+[0.826s] [ 65%] Built target xarm_hrc_msgs__rosidl_typesupport_fastrtps_c
+[0.826s] [ 76%] Built target xarm_hrc_msgs__rosidl_typesupport_fastrtps_cpp
+[0.826s] [ 76%] Built target xarm_hrc_msgs
+[0.827s] [ 78%] Built target xarm_hrc_msgs__py
+[0.827s] [ 87%] Built target xarm_hrc_msgs__rosidl_generator_py
+[0.827s] [ 91%] Built target xarm_hrc_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.827s] [ 95%] Built target xarm_hrc_msgs__rosidl_typesupport_c__pyext
+[0.827s] [100%] Built target xarm_hrc_msgs__rosidl_typesupport_introspection_c__pyext
+[0.958s] running egg_info
+[0.959s] writing xarm_hrc_msgs.egg-info/PKG-INFO
+[0.959s] writing dependency_links to xarm_hrc_msgs.egg-info/dependency_links.txt
+[0.964s] writing top-level names to xarm_hrc_msgs.egg-info/top_level.txt
+[0.994s] reading manifest file 'xarm_hrc_msgs.egg-info/SOURCES.txt'
+[0.995s] writing manifest file 'xarm_hrc_msgs.egg-info/SOURCES.txt'
+[1.087s] [100%] Built target ament_cmake_python_build_xarm_hrc_msgs_egg
+[1.212s] Invoked command in '/home/fernanda/dev_ws/build/xarm_hrc_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_hrc_msgs -- -j16 -l16
+[1.214s] Invoking command in '/home/fernanda/dev_ws/build/xarm_hrc_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_hrc_msgs
+[1.228s] -- Install configuration: ""
+[1.228s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/ament_index/resource_index/rosidl_interfaces/xarm_hrc_msgs
+[1.228s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs
+[1.228s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg
+[1.228s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/risk_level.h
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__functions.c
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__type_support.h
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__struct.h
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__functions.c
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__functions.h
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__functions.h
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__functions.c
+[1.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__struct.h
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__type_support.h
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__struct.h
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__functions.h
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__type_support.h
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/human_skeleton.h
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/velocity_override.h
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/environment/library_path.sh
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/environment/library_path.dsv
+[1.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/lib/libxarm_hrc_msgs__rosidl_generator_c.so
+[1.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs
+[1.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg
+[1.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail
+[1.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__rosidl_typesupport_fastrtps_c.h
+[1.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__rosidl_typesupport_fastrtps_c.h
+[1.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__rosidl_typesupport_fastrtps_c.h
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/lib/libxarm_hrc_msgs__rosidl_typesupport_fastrtps_c.so
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__type_support.c
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__rosidl_typesupport_introspection_c.h
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__type_support.c
+[1.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__type_support.c
+[1.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__rosidl_typesupport_introspection_c.h
+[1.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__rosidl_typesupport_introspection_c.h
+[1.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/lib/libxarm_hrc_msgs__rosidl_typesupport_introspection_c.so
+[1.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/lib/libxarm_hrc_msgs__rosidl_typesupport_c.so
+[1.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/human_skeleton.hpp
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__type_support.hpp
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__struct.hpp
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__builder.hpp
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__type_support.hpp
+[1.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__traits.hpp
+[1.235s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__struct.hpp
+[1.235s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__builder.hpp
+[1.235s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__builder.hpp
+[1.235s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__traits.hpp
+[1.235s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__struct.hpp
+[1.235s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__traits.hpp
+[1.235s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__type_support.hpp
+[1.236s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/risk_level.hpp
+[1.236s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/velocity_override.hpp
+[1.236s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs
+[1.236s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg
+[1.236s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail
+[1.237s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/dds_fastrtps
+[1.237s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__rosidl_typesupport_fastrtps_cpp.hpp
+[1.237s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__rosidl_typesupport_fastrtps_cpp.hpp
+[1.237s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__rosidl_typesupport_fastrtps_cpp.hpp
+[1.237s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.238s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/lib/libxarm_hrc_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.238s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs
+[1.238s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg
+[1.238s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__rosidl_typesupport_introspection_cpp.hpp
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__type_support.cpp
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__type_support.cpp
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/velocity_override__rosidl_typesupport_introspection_cpp.hpp
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__type_support.cpp
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/human_skeleton__rosidl_typesupport_introspection_cpp.hpp
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/lib/libxarm_hrc_msgs__rosidl_typesupport_introspection_cpp.so
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/lib/libxarm_hrc_msgs__rosidl_typesupport_cpp.so
+[1.239s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/environment/pythonpath.sh
+[1.240s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/environment/pythonpath.dsv
+[1.240s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs-0.0.0-py3.10.egg-info
+[1.240s] -- Installing: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[1.240s] -- Installing: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[1.240s] -- Installing: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[1.240s] -- Installing: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[1.240s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs
+[1.240s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/_xarm_hrc_msgs_s.ep.rosidl_typesupport_c.c
+[1.241s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/__init__.py
+[1.241s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/xarm_hrc_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.241s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/libxarm_hrc_msgs__rosidl_generator_py.so
+[1.241s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/xarm_hrc_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.241s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg
+[1.242s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg/__init__.py
+[1.242s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg/_velocity_override_s.c
+[1.242s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg/_velocity_override.py
+[1.242s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg/_human_skeleton.py
+[1.242s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg/_risk_level_s.c
+[1.242s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg/_risk_level.py
+[1.242s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg/_human_skeleton_s.c
+[1.242s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/xarm_hrc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.243s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/_xarm_hrc_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.243s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/_xarm_hrc_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.284s] Listing '/home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs'...
+[1.284s] Listing '/home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/msg'...
+[1.291s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/xarm_hrc_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[1.292s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/xarm_hrc_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[1.292s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages/xarm_hrc_msgs/xarm_hrc_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[1.293s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/lib/libxarm_hrc_msgs__rosidl_generator_py.so
+[1.293s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/msg/HumanSkeleton.idl
+[1.293s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/msg/RiskLevel.idl
+[1.293s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/msg/VelocityOverride.idl
+[1.294s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/msg/HumanSkeleton.msg
+[1.294s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/msg/RiskLevel.msg
+[1.294s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/msg/VelocityOverride.msg
+[1.294s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/ament_index/resource_index/package_run_dependencies/xarm_hrc_msgs
+[1.294s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/ament_index/resource_index/parent_prefix_path/xarm_hrc_msgs
+[1.294s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/environment/ament_prefix_path.sh
+[1.294s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/environment/ament_prefix_path.dsv
+[1.294s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/environment/path.sh
+[1.295s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/environment/path.dsv
+[1.295s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/local_setup.bash
+[1.295s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/local_setup.sh
+[1.295s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/local_setup.zsh
+[1.295s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/local_setup.dsv
+[1.295s] -- Installing: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/package.dsv
+[1.295s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/ament_index/resource_index/packages/xarm_hrc_msgs
+[1.296s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_generator_cExport.cmake
+[1.296s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.296s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.296s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.296s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.296s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.296s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgs__rosidl_typesupport_cExport.cmake
+[1.296s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.297s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_generator_cppExport.cmake
+[1.297s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.297s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.297s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.297s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.297s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgs__rosidl_typesupport_cppExport.cmake
+[1.297s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.297s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_generator_pyExport.cmake
+[1.298s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/export_xarm_hrc_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.298s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/rosidl_cmake-extras.cmake
+[1.298s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.298s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.298s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.298s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.298s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.298s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.299s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgsConfig.cmake
+[1.299s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake/xarm_hrc_msgsConfig-version.cmake
+[1.299s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/package.xml
+[1.302s] Invoked command in '/home/fernanda/dev_ws/build/xarm_hrc_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_hrc_msgs

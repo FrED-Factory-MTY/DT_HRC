@@ -1,0 +1,16 @@
+/home/fernanda/dev_ws/install/dt_sync/lib/dt_sync/dt_sync_node
+/home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/package_run_dependencies/dt_sync
+/home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/parent_prefix_path/dt_sync
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/ament_prefix_path.sh
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/ament_prefix_path.dsv
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/path.sh
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/environment/path.dsv
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.bash
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.sh
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.zsh
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/local_setup.dsv
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/package.dsv
+/home/fernanda/dev_ws/install/dt_sync/share/ament_index/resource_index/packages/dt_sync
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/cmake/dt_syncConfig.cmake
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/cmake/dt_syncConfig-version.cmake
+/home/fernanda/dev_ws/install/dt_sync/share/dt_sync/package.xml

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "xarm_hrc_msgs__py",
+		"source" : "/home/fernanda/dev_ws/build/xarm_hrc_msgs/xarm_hrc_msgs__py"
+	}
+}

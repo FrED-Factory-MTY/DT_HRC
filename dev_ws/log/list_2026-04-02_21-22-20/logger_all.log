@@ -1,0 +1,232 @@
+[0.084s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'list', '-p', '--base-paths', '/home/fernanda/dev_ws']
+[0.084s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='list', build_base='build', ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['/home/fernanda/dev_ws'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], topological_order=False, names_only=False, paths_only=True, topological_graph=False, topological_graph_dot=False, topological_graph_density=False, topological_graph_legend=False, topological_graph_dot_cluster=False, topological_graph_dot_include_skipped=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7acdfd394940>, verb_extension=<colcon_package_information.verb.list.ListVerb object at 0x7acdfd30d4e0>, main=<bound method ListVerb.main of <colcon_package_information.verb.list.ListVerb object at 0x7acdfd30d4e0>>, mixin_verb=('list',))
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.213s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/fernanda/dev_ws'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extensions ['ignore', 'ignore_ament_install']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extension 'ignore'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extension 'ignore_ament_install'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extensions ['colcon_pkg']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extension 'colcon_pkg'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extensions ['colcon_meta']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extension 'colcon_meta'
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extensions ['ros']
+[0.213s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extension 'ros'
+[0.220s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extensions ['cmake', 'python']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extension 'cmake'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extension 'python'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extensions ['python_setup_py']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws) by extension 'python_setup_py'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/build) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/build) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/build) ignored
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/install) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/install) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/install) ignored
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/log) by extensions ['ignore', 'ignore_ament_install']
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/log) by extension 'ignore'
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/log) ignored
+[0.221s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extension 'ignore'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extension 'ignore_ament_install'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extensions ['colcon_pkg']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extension 'colcon_pkg'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extensions ['colcon_meta']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extension 'colcon_meta'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extensions ['ros']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extension 'ros'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extensions ['cmake', 'python']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extension 'cmake'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extension 'python'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extensions ['python_setup_py']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src) by extension 'python_setup_py'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extensions ['ignore', 'ignore_ament_install']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extension 'ignore'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extension 'ignore_ament_install'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extensions ['colcon_pkg']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extension 'colcon_pkg'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extensions ['colcon_meta']
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extension 'colcon_meta'
+[0.222s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extension 'ros'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extensions ['cmake', 'python']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extension 'cmake'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extension 'python'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extensions ['python_setup_py']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2) by extension 'python_setup_py'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extensions ['ignore', 'ignore_ament_install']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extension 'ignore'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extension 'ignore_ament_install'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extensions ['colcon_pkg']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extension 'colcon_pkg'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extensions ['colcon_meta']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extension 'colcon_meta'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extensions ['ros']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extension 'ros'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extensions ['cmake', 'python']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extension 'cmake'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extension 'python'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extensions ['python_setup_py']
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo) by extension 'python_setup_py'
+[0.223s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extensions ['ignore', 'ignore_ament_install']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extension 'ignore'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extension 'ignore_ament_install'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extensions ['colcon_pkg']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extension 'colcon_pkg'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extensions ['colcon_meta']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extension 'colcon_meta'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extensions ['ros']
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo) by extension 'ros'
+[0.226s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/demo/mbot_demo' with type 'ros.ament_cmake' and name 'mbot_demo'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extensions ['ignore', 'ignore_ament_install']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extension 'ignore'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extension 'ignore_ament_install'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extensions ['colcon_pkg']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extension 'colcon_pkg'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extensions ['colcon_meta']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extension 'colcon_meta'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extensions ['ros']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extension 'ros'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extensions ['cmake', 'python']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extension 'cmake'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extension 'python'
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extensions ['python_setup_py']
+[0.226s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty) by extension 'python_setup_py'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extensions ['ignore', 'ignore_ament_install']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'ignore'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'ignore_ament_install'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extensions ['colcon_pkg']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'colcon_pkg'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extensions ['colcon_meta']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'colcon_meta'
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extensions ['ros']
+[0.227s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin) by extension 'ros'
+[0.228s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/thirdparty/realsense_gazebo_plugin' with type 'ros.ament_cmake' and name 'realsense_gazebo_plugin'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extensions ['ignore', 'ignore_ament_install']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extension 'ignore'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extension 'ignore_ament_install'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extensions ['colcon_pkg']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extension 'colcon_pkg'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extensions ['colcon_meta']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extension 'colcon_meta'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extensions ['ros']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib) by extension 'ros'
+[0.229s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/uf_ros_lib' with type 'ros.ament_python' and name 'uf_ros_lib'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extensions ['ignore', 'ignore_ament_install']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extension 'ignore'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extension 'ignore_ament_install'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extensions ['colcon_pkg']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extension 'colcon_pkg'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extensions ['colcon_meta']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extension 'colcon_meta'
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extensions ['ros']
+[0.229s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_api) by extension 'ros'
+[0.231s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_api' with type 'ros.ament_cmake' and name 'xarm_api'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extensions ['ignore', 'ignore_ament_install']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extension 'ignore'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extension 'ignore_ament_install'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extensions ['colcon_pkg']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extension 'colcon_pkg'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extensions ['colcon_meta']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extension 'colcon_meta'
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extensions ['ros']
+[0.231s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller) by extension 'ros'
+[0.232s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_controller' with type 'ros.ament_cmake' and name 'xarm_controller'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extensions ['ignore', 'ignore_ament_install']
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extension 'ignore'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extension 'ignore_ament_install'
+[0.232s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extension 'colcon_pkg'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extensions ['colcon_meta']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extension 'colcon_meta'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extensions ['ros']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_description) by extension 'ros'
+[0.233s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_description' with type 'ros.ament_cmake' and name 'xarm_description'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extension 'ignore'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extension 'ignore_ament_install'
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extensions ['colcon_pkg']
+[0.233s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extension 'colcon_pkg'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extensions ['colcon_meta']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extension 'colcon_meta'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extensions ['ros']
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo) by extension 'ros'
+[0.234s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_gazebo' with type 'ros.ament_cmake' and name 'xarm_gazebo'
+[0.234s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extensions ['ignore', 'ignore_ament_install']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extension 'ignore'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extension 'ignore_ament_install'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extensions ['colcon_pkg']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extension 'colcon_pkg'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extensions ['colcon_meta']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extension 'colcon_meta'
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extensions ['ros']
+[0.235s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config) by extension 'ros'
+[0.243s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_config' with type 'ros.ament_cmake' and name 'xarm_moveit_config'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extension 'ignore_ament_install'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extensions ['colcon_pkg']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extension 'colcon_pkg'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extensions ['colcon_meta']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extension 'colcon_meta'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extensions ['ros']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo) by extension 'ros'
+[0.245s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_moveit_servo' with type 'ros.ament_cmake' and name 'xarm_moveit_servo'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs) by extension 'ros'
+[0.246s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_msgs' with type 'ros.ament_cmake' and name 'xarm_msgs'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner) by extension 'ros'
+[0.247s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_planner' with type 'ros.ament_cmake' and name 'xarm_planner'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extension 'ignore'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extension 'ignore_ament_install'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extensions ['colcon_pkg']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extension 'colcon_pkg'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extensions ['colcon_meta']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extension 'colcon_meta'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extensions ['ros']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk) by extension 'ros'
+[0.248s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_sdk' with type 'ros.ament_cmake' and name 'xarm_sdk'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extensions ['ignore', 'ignore_ament_install']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extension 'ignore'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extension 'ignore_ament_install'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extensions ['colcon_pkg']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extension 'colcon_pkg'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extensions ['colcon_meta']
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extension 'colcon_meta'
+[0.248s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extension 'ros'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extensions ['cmake', 'python']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extension 'cmake'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extension 'python'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extensions ['python_setup_py']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision) by extension 'python_setup_py'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup) by extension 'ros'
+[0.250s] DEBUG:colcon.colcon_core.package_identification:Package '/home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup' with type 'ros.ament_cmake' and name 'd435i_xarm_setup'
+[0.250s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults

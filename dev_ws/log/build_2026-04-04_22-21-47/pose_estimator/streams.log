@@ -1,0 +1,25 @@
+[1.080s] Invoking command in '/home/fernanda/dev_ws/src/hrc_dt/pose_estimator': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/build/pose_estimator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fernanda/dev_ws/install/pose_estimator/lib/python3.10/site-packages:/home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/pose_estimator build --build-base /home/fernanda/dev_ws/build/pose_estimator/build install --record /home/fernanda/dev_ws/build/pose_estimator/install.log --single-version-externally-managed install_data
+[1.458s] running egg_info
+[1.459s] writing ../../../build/pose_estimator/pose_estimator.egg-info/PKG-INFO
+[1.460s] writing dependency_links to ../../../build/pose_estimator/pose_estimator.egg-info/dependency_links.txt
+[1.460s] writing entry points to ../../../build/pose_estimator/pose_estimator.egg-info/entry_points.txt
+[1.460s] writing requirements to ../../../build/pose_estimator/pose_estimator.egg-info/requires.txt
+[1.460s] writing top-level names to ../../../build/pose_estimator/pose_estimator.egg-info/top_level.txt
+[1.463s] reading manifest file '../../../build/pose_estimator/pose_estimator.egg-info/SOURCES.txt'
+[1.464s] writing manifest file '../../../build/pose_estimator/pose_estimator.egg-info/SOURCES.txt'
+[1.464s] running build
+[1.464s] running build_py
+[1.465s] copying pose_estimator/skeleton_to_joint_states.py -> /home/fernanda/dev_ws/build/pose_estimator/build/lib/pose_estimator
+[1.465s] running install
+[1.465s] running install_lib
+[1.466s] copying /home/fernanda/dev_ws/build/pose_estimator/build/lib/pose_estimator/skeleton_to_joint_states.py -> /home/fernanda/dev_ws/install/pose_estimator/lib/python3.10/site-packages/pose_estimator
+[1.467s] byte-compiling /home/fernanda/dev_ws/install/pose_estimator/lib/python3.10/site-packages/pose_estimator/skeleton_to_joint_states.py to skeleton_to_joint_states.cpython-310.pyc
+[1.469s] running install_data
+[1.470s] running install_egg_info
+[1.472s] removing '/home/fernanda/dev_ws/install/pose_estimator/lib/python3.10/site-packages/pose_estimator-0.0.0-py3.10.egg-info' (and everything under it)
+[1.472s] Copying ../../../build/pose_estimator/pose_estimator.egg-info to /home/fernanda/dev_ws/install/pose_estimator/lib/python3.10/site-packages/pose_estimator-0.0.0-py3.10.egg-info
+[1.473s] running install_scripts
+[1.496s] Installing skeleton_node script to /home/fernanda/dev_ws/install/pose_estimator/lib/pose_estimator
+[1.496s] Installing skeleton_to_joint_states script to /home/fernanda/dev_ws/install/pose_estimator/lib/pose_estimator
+[1.497s] writing list of installed files to '/home/fernanda/dev_ws/build/pose_estimator/install.log'
+[1.529s] Invoked command in '/home/fernanda/dev_ws/src/hrc_dt/pose_estimator' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/build/pose_estimator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fernanda/dev_ws/install/pose_estimator/lib/python3.10/site-packages:/home/fernanda/dev_ws/install/xarm_hrc_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/pose_estimator build --build-base /home/fernanda/dev_ws/build/pose_estimator/build install --record /home/fernanda/dev_ws/build/pose_estimator/install.log --single-version-externally-managed install_data

@@ -1,0 +1,1 @@
+Invoking command in '/home/fernanda/dev_ws/build/safety_monitor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/hrc_dt/safety_monitor -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/safety_monitor

@@ -1,0 +1,165 @@
+[0.011s] Invoking command in '/home/fernanda/dev_ws/build/xarm_planner': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_planner -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_planner
+[0.045s] -- The C compiler identification is GNU 11.4.0
+[0.079s] -- The CXX compiler identification is GNU 11.4.0
+[0.083s] -- Detecting C compiler ABI info
+[0.124s] -- Detecting C compiler ABI info - done
+[0.128s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.128s] -- Detecting C compile features
+[0.129s] -- Detecting C compile features - done
+[0.130s] -- Detecting CXX compiler ABI info
+[0.179s] -- Detecting CXX compiler ABI info - done
+[0.183s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.183s] -- Detecting CXX compile features
+[0.184s] -- Detecting CXX compile features - done
+[0.185s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.279s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.353s] -- Found moveit: 2.5.9 (/opt/ros/humble/share/moveit/cmake)
+[0.360s] -- Found moveit_ros_planning_interface: 2.5.9 (/opt/ros/humble/share/moveit_ros_planning_interface/cmake)
+[0.881s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: date_time filesystem program_options system thread 
+[1.030s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.040s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.051s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.061s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.072s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.195s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[1.227s] -- Found parameter_traits: 0.5.0 (/opt/ros/humble/share/parameter_traits/cmake)
+[1.254s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.256s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.311s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.334s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.383s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.393s] -- Found Threads: TRUE  
+[1.426s] -- Found rclcpp_lifecycle: 16.0.15 (/opt/ros/humble/share/rclcpp_lifecycle/cmake)
+[1.442s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: filesystem 
+[1.556s] -- library: /usr/lib/x86_64-linux-gnu/libcurl.so
+[1.659s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.659s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.760s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread chrono 
+[1.780s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: thread system filesystem regex date_time program_options 
+[1.794s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0") found components: system filesystem date_time program_options thread 
+[1.812s] -- Found xarm_msgs: 0.0.0 (/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/cmake)
+[1.838s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.042s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.049s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.052s] -- Configured cppcheck include dirs: /home/fernanda/dev_ws/src/xarm_ros2/xarm_planner/include
+[2.052s] -- Configured cppcheck exclude dirs and/or files: 
+[2.058s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[2.058s] -- Configured cpplint exclude dirs and/or files: 
+[2.060s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.063s] -- Added test 'lint_cmake' to check CMake code style
+[2.065s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.071s] -- Added test 'uncrustify' to check C / C++ code style
+[2.071s] -- Configured uncrustify additional arguments: 
+[2.073s] -- Added test 'xmllint' to check XML markup files
+[2.077s] -- Configuring done
+[2.177s] -- Generating done
+[2.200s] -- Build files have been written to: /home/fernanda/dev_ws/build/xarm_planner
+[2.211s] Invoked command in '/home/fernanda/dev_ws/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_planner -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/xarm_planner
+[2.212s] Invoking command in '/home/fernanda/dev_ws/build/xarm_planner': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_planner -- -j16 -l16
+[2.309s] [  4%] [32mBuilding CXX object CMakeFiles/test_xarm_planner_client_joint.dir/test/test_xarm_planner_client_joint.cpp.o[0m
+[2.310s] [  9%] [32mBuilding CXX object CMakeFiles/test_xarm_planner_client_pose.dir/test/test_xarm_planner_client_pose.cpp.o[0m
+[2.311s] [ 13%] [32mBuilding CXX object CMakeFiles/test_lite_gripper_realmove.dir/test/test_lite_gripper_realmove.cpp.o[0m
+[2.311s] [ 18%] [32mBuilding CXX object CMakeFiles/xarm_planner.dir/src/xarm_planner.cpp.o[0m
+[2.312s] [ 22%] [32mBuilding CXX object CMakeFiles/test_xarm_gripper_planner_client_joint.dir/test/test_xarm_gripper_planner_client_joint.cpp.o[0m
+[5.056s] [ 27%] [32m[1mLinking CXX executable test_lite_gripper_realmove[0m
+[5.194s] [ 27%] Built target test_lite_gripper_realmove
+[5.430s] [ 31%] [32m[1mLinking CXX executable test_xarm_planner_client_pose[0m
+[5.441s] [ 36%] [32m[1mLinking CXX executable test_xarm_gripper_planner_client_joint[0m
+[5.538s] [ 40%] [32m[1mLinking CXX executable test_xarm_planner_client_joint[0m
+[5.589s] [ 40%] Built target test_xarm_planner_client_pose
+[5.599s] [ 40%] Built target test_xarm_gripper_planner_client_joint
+[5.682s] [ 40%] Built target test_xarm_planner_client_joint
+[7.522s] [ 45%] [32m[1mLinking CXX shared library libxarm_planner.so[0m
+[7.809s] [ 45%] Built target xarm_planner
+[7.824s] [ 59%] [32mBuilding CXX object CMakeFiles/xarm_planner_node.dir/src/xarm_planner_node.cpp.o[0m
+[7.824s] [ 59%] [32mBuilding CXX object CMakeFiles/test_xarm_planner_api_joint.dir/test/test_xarm_planner_api_joint.cpp.o[0m
+[7.824s] [ 59%] [32mBuilding CXX object CMakeFiles/xarm_gripper_planner_node.dir/src/xarm_gripper_planner_node.cpp.o[0m
+[7.824s] [ 63%] [32mBuilding CXX object CMakeFiles/test_dual_xarm_planner_api_joint.dir/test/test_dual_xarm_planner_api_joint.cpp.o[0m
+[7.824s] [ 68%] [32mBuilding CXX object CMakeFiles/test_xarm_planner_api_pose.dir/test/test_xarm_planner_api_pose.cpp.o[0m
+[7.824s] [ 72%] [32mBuilding CXX object CMakeFiles/test_xarm_gripper_planner_api_joint.dir/test/test_xarm_gripper_planner_api_joint.cpp.o[0m
+[13.929s] [ 77%] [32m[1mLinking CXX executable test_xarm_gripper_planner_api_joint[0m
+[13.973s] [ 81%] [32m[1mLinking CXX executable test_dual_xarm_planner_api_joint[0m
+[14.018s] [ 86%] [32m[1mLinking CXX executable test_xarm_planner_api_joint[0m
+[14.018s] [ 90%] [32m[1mLinking CXX executable test_xarm_planner_api_pose[0m
+[14.173s] [ 90%] Built target test_xarm_gripper_planner_api_joint
+[14.209s] [ 90%] Built target test_dual_xarm_planner_api_joint
+[14.252s] [ 90%] Built target test_xarm_planner_api_pose
+[14.252s] [ 90%] Built target test_xarm_planner_api_joint
+[14.785s] [ 95%] [32m[1mLinking CXX executable xarm_gripper_planner_node[0m
+[15.013s] [ 95%] Built target xarm_gripper_planner_node
+[15.569s] [100%] [32m[1mLinking CXX executable xarm_planner_node[0m
+[15.982s] [100%] Built target xarm_planner_node
+[15.989s] Invoked command in '/home/fernanda/dev_ws/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_planner -- -j16 -l16
+[15.990s] Invoking command in '/home/fernanda/dev_ws/build/xarm_planner': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_planner
+[15.999s] -- Install configuration: ""
+[15.999s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/include
+[15.999s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/include/xarm_planner
+[15.999s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/include/xarm_planner/xarm_planner.h
+[15.999s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/libxarm_planner.so
+[16.000s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/libxarm_planner.so" to ""
+[16.000s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/xarm_planner_node
+[16.002s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/xarm_planner_node" to ""
+[16.002s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/xarm_gripper_planner_node
+[16.003s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/xarm_gripper_planner_node" to ""
+[16.003s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_planner_api_joint
+[16.003s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_planner_api_joint" to ""
+[16.003s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_dual_xarm_planner_api_joint
+[16.004s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_dual_xarm_planner_api_joint" to ""
+[16.004s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_planner_api_pose
+[16.004s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_planner_api_pose" to ""
+[16.004s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_gripper_planner_api_joint
+[16.004s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_gripper_planner_api_joint" to ""
+[16.004s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_planner_client_joint
+[16.005s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_planner_client_joint" to ""
+[16.005s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_planner_client_pose
+[16.005s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_planner_client_pose" to ""
+[16.005s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_gripper_planner_client_joint
+[16.006s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_xarm_gripper_planner_client_joint" to ""
+[16.006s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_lite_gripper_realmove
+[16.006s] -- Set runtime path of "/home/fernanda/dev_ws/install/xarm_planner/lib/xarm_planner/test_lite_gripper_realmove" to ""
+[16.006s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm7_planner_realmove.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_move_group.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_lite_gripper_realmove.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/lite6_planner_gazebo.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_xarm_planner_client_joint.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_xarm_gripper_planner_client_joint.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm6_planner_fake.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm7_mirror_planner_gazebo.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_dual_xarm_planner_api_joint.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/lite6_planner_realmove.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/_dual_robot_planner.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_xarm_planner_api_joint.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/uf850_planner_realmove.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/uf850_planner_fake.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm7_mirror_planner_fake.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/uf850_planner_gazebo.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm5_planner_gazebo.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/lite6_planner_fake.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_xarm_planner_api_pose.launch.py
+[16.007s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm7_planner_gazebo.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm6_planner_gazebo.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_xarm_gripper_planner_api_joint.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/test_xarm_planner_client_pose.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm5_planner_realmove.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm6_planner_realmove.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm7_mirror_planner_realmove.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/_robot_planner.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm7_planner_fake.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner//launch/xarm5_planner_fake.launch.py
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/ament_index/resource_index/package_run_dependencies/xarm_planner
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/ament_index/resource_index/parent_prefix_path/xarm_planner
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/environment/ament_prefix_path.sh
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/environment/ament_prefix_path.dsv
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/environment/path.sh
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/environment/path.dsv
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/local_setup.bash
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/local_setup.sh
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/local_setup.zsh
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/local_setup.dsv
+[16.008s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.dsv
+[16.009s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/ament_index/resource_index/packages/xarm_planner
+[16.009s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/cmake/xarm_plannerConfig.cmake
+[16.009s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/cmake/xarm_plannerConfig-version.cmake
+[16.009s] -- Installing: /home/fernanda/dev_ws/install/xarm_planner/share/xarm_planner/package.xml
+[16.010s] Invoked command in '/home/fernanda/dev_ws/build/xarm_planner' returned '0': AMENT_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/uf_ros_lib:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins PYTHONPATH=/home/fernanda/dev_ws/install/xarm_msgs/local/lib/python3.10/dist-packages:/home/fernanda/dev_ws/install/uf_ros_lib/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_planner

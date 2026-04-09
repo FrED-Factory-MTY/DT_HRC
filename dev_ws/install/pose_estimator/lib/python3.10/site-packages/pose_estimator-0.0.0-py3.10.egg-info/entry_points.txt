@@ -1,0 +1,4 @@
+[console_scripts]
+skeleton_node = pose_estimator.skeleton_node:main
+skeleton_to_joint_states = pose_estimator.skeleton_to_joint_states:main
+

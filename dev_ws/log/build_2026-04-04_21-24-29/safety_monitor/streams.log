@@ -1,0 +1,239 @@
+[0.201s] Invoking command in '/home/fernanda/dev_ws/build/safety_monitor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake /home/fernanda/dev_ws/src/hrc_dt/safety_monitor -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/safety_monitor
+[0.210s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.299s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.317s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.319s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.323s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.329s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.337s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.358s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.358s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.432s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.463s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.480s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.492s] -- Found xarm_hrc_msgs: 0.0.0 (/home/fernanda/dev_ws/install/xarm_hrc_msgs/share/xarm_hrc_msgs/cmake)
+[0.507s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.563s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.563s] -- Configured cppcheck include dirs: 
+[0.563s] -- Configured cppcheck exclude dirs and/or files: 
+[0.564s] -- Added test 'lint_cmake' to check CMake code style
+[0.564s] -- Added test 'uncrustify' to check C / C++ code style
+[0.564s] -- Configured uncrustify additional arguments: 
+[0.565s] -- Added test 'xmllint' to check XML markup files
+[0.566s] -- Configuring done
+[0.572s] -- Generating done
+[0.575s] -- Build files have been written to: /home/fernanda/dev_ws/build/safety_monitor
+[0.581s] Invoked command in '/home/fernanda/dev_ws/build/safety_monitor' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake /home/fernanda/dev_ws/src/hrc_dt/safety_monitor -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/safety_monitor
+[0.582s] Invoking command in '/home/fernanda/dev_ws/build/safety_monitor': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/fernanda/dev_ws/build/safety_monitor -- -j16 -l16
+[0.617s] [ 50%] [32mBuilding CXX object CMakeFiles/safety_monitor_node.dir/src/safety_monitor_node.cpp.o[0m
+[2.115s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:55:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ in namespace ‘[01m[Ksensor_msgs[m[K’ does not name a type
+[2.115s]    55 | _state(const sensor_msgs::[01;31m[Kmsg[m[K:JointState::SharedPtr msg)
+[2.115s]       |                           [01;31m[K^~~[m[K
+[2.115s] 
+[2.115s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/joint_state.hpp:7[m[K,
+[2.115s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:2[m[K:
+[2.115s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K‘[01m[Ksensor_msgs::msg[m[K’ declared here
+[2.115s]    31 | namespace [01;36m[Kmsg[m[K
+[2.115s]       |           [01;36m[K^~~[m[K
+[2.115s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:55:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K:[m[K’ token
+[2.116s]    55 | ate(const sensor_msgs::msg[01;31m[K:[m[KJointState::SharedPtr msg)
+[2.116s]       |                           [01;31m[K^[m[K
+[2.116s] 
+[2.154s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In constructor ‘[01m[KSafetyMonitorNode::SafetyMonitorNode()[m[K’:
+[2.154s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:32:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_pub[m[K’ was not declared in this scope; did you mean ‘[01m[Kmarker_pub_[m[K’?
+[2.154s]    32 |         [01;31m[Kmarker_pub[m[K=create_publisher<visualization_msgs::msg::MarkerArray>(
+[2.154s]       |         [01;31m[K^~~~~~~~~~[m[K
+[2.154s]       |         [32m[Kmarker_pub_[m[K
+[2.154s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:35:69:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSafetyMonitorNode::create_subscription<sensor_msgs::msg::JointState>(const char [19], int)[m[K’
+[2.154s]    35 | [01;31m[Kiption<sensor_msgs::msg::JointState>([m[K
+[2.154s]       | [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[2.154s] 
+[2.155s]    36 | [01;31m[K,10[m[K
+[2.155s]       | [01;31m[K~~~[m[K                                  
+[2.155s] 
+[2.155s]    37 | 
+[2.155s]       |                                      
+[2.155s] 
+[2.155s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+[2.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+[2.155s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.155s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:1[m[K:
+[2.155s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+[2.155s]   219 |   [01;36m[Kcreate_subscription[m[K(
+[2.155s]       |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[2.155s] [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[2.157s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:35:69:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 2 provided
+[2.157s]    35 | [01;36m[Kiption<sensor_msgs::msg::JointState>([m[K
+[2.157s]       | [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[2.157s] 
+[2.157s]    36 | [01;36m[K,10[m[K
+[2.157s]       | [01;36m[K~~~[m[K                                  
+[2.157s] 
+[2.157s]    37 | 
+[2.157s]       |                                      
+[2.157s] 
+[2.161s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:41:85:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+[2.161s]    41 | an_state,this,std::placeholders::_1)[01;31m[K;[m[K
+[2.161s]       |                                     [01;31m[K^[m[K
+[2.161s] 
+[2.161s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:39:69:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+[2.161s]    39 | iption<sensor_msgs::msg::JointState>[01;36m[K([m[K
+[2.161s]       |                                     [01;36m[K^[m[K
+[2.161s] 
+[2.172s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kvoid SafetyMonitorNode::on_robot_state(sensor_msgs::msg::JointState_<std::allocator<void> >::SharedPtr)[m[K’:
+[2.172s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:52:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_robot[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_robot_[m[K’?
+[2.172s]    52 |         [01;31m[Klatest_robot[m[K=msg;
+[2.172s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[2.172s]       |         [32m[Klatest_robot_[m[K
+[2.174s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kvoid SafetyMonitorNode::on_human_state(int)[m[K’:
+[2.174s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:57:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_human[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_human_[m[K’?
+[2.174s]    57 |         [01;31m[Klatest_human[m[K=msg;
+[2.174s]       |         [01;31m[K^~~~~~~~~~~~[m[K
+[2.174s]       |         [32m[Klatest_human_[m[K
+[2.175s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:57:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ was not declared in this scope
+[2.175s]    57 |         latest_human=[01;31m[Kmsg[m[K;
+[2.175s]       |                      [01;31m[K^~~[m[K
+[2.175s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:57:22:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+[2.175s] In file included from [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:7[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.175s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.175s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:1[m[K:
+[2.175s] [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kbuiltin_interfaces::msg[m[K’
+[2.175s]    27 | namespace [01;36m[Kmsg[m[K
+[2.176s]       |           [01;36m[K^~~[m[K
+[2.176s] In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/set_parameters_result.hpp:7[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos_overriding_options.hpp:28[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription_options.hpp:30[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:45[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.176s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:1[m[K:
+[2.176s] [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::msg[m[K’
+[2.176s]    27 | namespace [01;36m[Kmsg[m[K
+[2.176s]       |           [01;36m[K^~~[m[K
+[2.176s] In file included from [01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__struct.hpp:23[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/metrics_message.hpp:7[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/collector/generate_statistics_message.hpp:21[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:23[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.176s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.177s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:1[m[K:
+[2.177s] [01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstatistics_msgs::msg[m[K’
+[2.177s]    27 | namespace [01;36m[Kmsg[m[K
+[2.177s]       |           [01;36m[K^~~[m[K
+[2.177s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__struct.hpp:20[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/joint_state.hpp:7[m[K,
+[2.177s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:2[m[K:
+[2.177s] [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/header__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd_msgs::msg[m[K’
+[2.177s]    31 | namespace [01;36m[Kmsg[m[K
+[2.177s]       |           [01;36m[K^~~[m[K
+[2.177s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/joint_state.hpp:7[m[K,
+[2.177s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:2[m[K:
+[2.177s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ksensor_msgs::msg[m[K’
+[2.177s]    31 | namespace [01;36m[Kmsg[m[K
+[2.177s]       |           [01;36m[K^~~[m[K
+[2.177s] In file included from [01m[K/home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/risk_level.hpp:7[m[K,
+[2.177s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:3[m[K:
+[2.177s] [01m[K/home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kxarm_hrc_msgs::msg[m[K’
+[2.177s]    31 | namespace [01;36m[Kmsg[m[K
+[2.177s]       |           [01;36m[K^~~[m[K
+[2.177s] In file included from [01m[K/opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/pose__struct.hpp:20[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp:22[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__struct.hpp:20[m[K,
+[2.177s]                  from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/marker_array.hpp:7[m[K,
+[2.177s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:5[m[K:
+[2.177s] [01m[K/opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/point__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg[m[K’
+[2.178s]    27 | namespace [01;36m[Kmsg[m[K
+[2.178s]       |           [01;36m[K^~~[m[K
+[2.178s] In file included from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp:35[m[K,
+[2.178s]                  from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__struct.hpp:20[m[K,
+[2.178s]                  from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/marker_array.hpp:7[m[K,
+[2.178s]                  from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:5[m[K:
+[2.178s] [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kvisualization_msgs::msg[m[K’
+[2.178s]    27 | namespace [01;36m[Kmsg[m[K
+[2.178s]       |           [01;36m[K^~~[m[K
+[2.178s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kdouble SafetyMonitorNode::capsule_distance(const Capsule&, const Capsule&)[m[K’:
+[2.178s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:63:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdy[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[2.178s]    63 |         double [01;35m[Kdy[m[K=a.y-b.y;
+[2.178s]       |                [01;35m[K^~[m[K
+[2.182s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kstd::vector<Capsule> SafetyMonitorNode::build_human_capsules()[m[K’:
+[2.182s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:84:14:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_human[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_human_[m[K’?
+[2.182s]    84 |         if (![01;31m[Klatest_human[m[K) return {};
+[2.182s]       |              [01;31m[K^~~~~~~~~~~~[m[K
+[2.182s]       |              [32m[Klatest_human_[m[K
+[2.182s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ before ‘[01m[K{[m[K’ token
+[2.182s]    91 |             [01;31m[K{[m[K"head", 0.0, 1.0, 1.7, 0.11, 0.10},
+[2.182s]       |             [01;31m[K^[m[K
+[2.182s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:85:15:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[2.182s]    85 |         return[01;36m[K{[m[K
+[2.182s]       |               [01;36m[K^[m[K
+[2.182s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K{[m[K’ token
+[2.182s]    91 |             [01;31m[K{[m[K"head", 0.0, 1.0, 1.7, 0.11, 0.10},
+[2.183s]       |             [01;31m[K^[m[K
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:14:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[2.183s]    91 |             {[01;35m[K"head"[m[K, 0.0, 1.0, 1.7, 0.11, 0.10},
+[2.183s]       |              [01;35m[K^~~~~~[m[K
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:27:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[2.183s]    91 |             {"head", 0.0, [01;35m[K1.0[m[K, 1.7, 0.11, 0.10},
+[2.183s]       |                           [01;35m[K^~~[m[K
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:32:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[2.183s]    91 |        {"head", 0.0, 1.0, [01;35m[K1.7[m[K, 0.11, 0.10},
+[2.183s]       |                           [01;35m[K^~~[m[K
+[2.183s] 
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:37:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[2.183s]    91 |   {"head", 0.0, 1.0, 1.7, [01;35m[K0.11[m[K, 0.10},
+[2.183s]       |                           [01;35m[K^~~~[m[K
+[2.183s] 
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:43:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[2.183s]    91 |  {"head", 0.0, 1.0, 1.7, 0.11, [01;35m[K0.10[m[K},
+[2.183s]       |                                [01;35m[K^~~~[m[K
+[2.183s] 
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+[2.183s]    91 |  {"head", 0.0, 1.0, 1.7, 0.11, 0.10[01;31m[K}[m[K,
+[2.183s]       |                                    [01;31m[K^[m[K
+[2.183s] 
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:47:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:48:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K,[m[K’ token
+[2.183s]    91 |  {"head", 0.0, 1.0, 1.7, 0.11, 0.10}[01;31m[K,[m[K
+[2.183s]       |                                     [01;31m[K^[m[K
+[2.183s] 
+[2.183s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:92:9:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+[2.183s]    92 |         [01;31m[K}[m[K;
+[2.184s]       |         [01;31m[K^[m[K
+[2.185s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kvoid SafetyMonitorNode::evaluate_safety()[m[K’:
+[2.185s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:97:14:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_robot[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_robot_[m[K’?
+[2.185s]    97 |         if (![01;31m[Klatest_robot[m[K || !latest_human) return;
+[2.185s]       |              [01;31m[K^~~~~~~~~~~~[m[K
+[2.186s]       |              [32m[Klatest_robot_[m[K
+[2.188s] [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:97:31:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_human[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_human_[m[K’?
+[2.188s]    97 |     if (!latest_robot || ![01;31m[Klatest_human[m[K) return;
+[2.188s]       |                           [01;31m[K^~~~~~~~~~~~[m[K
+[2.188s]       |                           [32m[Klatest_human_[m[K
+[2.952s] gmake[2]: *** [CMakeFiles/safety_monitor_node.dir/build.make:76: CMakeFiles/safety_monitor_node.dir/src/safety_monitor_node.cpp.o] Error 1
+[2.952s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/safety_monitor_node.dir/all] Error 2
+[2.952s] gmake: *** [Makefile:146: all] Error 2
+[2.954s] Invoked command in '/home/fernanda/dev_ws/build/safety_monitor' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/fernanda/dev_ws/build/safety_monitor -- -j16 -l16

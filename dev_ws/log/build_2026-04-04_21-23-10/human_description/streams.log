@@ -1,0 +1,31 @@
+[0.014s] Invoking command in '/home/fernanda/dev_ws/build/human_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/hrc_dt/human_description -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/human_description
+[0.212s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.212s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.212s] -- Added test 'lint_cmake' to check CMake code style
+[0.212s] -- Added test 'xmllint' to check XML markup files
+[0.212s] -- Configuring done
+[0.212s] -- Generating done
+[0.212s] -- Build files have been written to: /home/fernanda/dev_ws/build/human_description
+[0.216s] Invoked command in '/home/fernanda/dev_ws/build/human_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake /home/fernanda/dev_ws/src/hrc_dt/human_description -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/human_description
+[0.216s] Invoking command in '/home/fernanda/dev_ws/build/human_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/human_description -- -j16 -l16
+[0.248s] Invoked command in '/home/fernanda/dev_ws/build/human_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --build /home/fernanda/dev_ws/build/human_description -- -j16 -l16
+[0.258s] Invoking command in '/home/fernanda/dev_ws/build/human_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/human_description
+[0.265s] -- Install configuration: ""
+[0.265s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/urdf
+[0.266s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/urdf/human.urdf.xacro
+[0.266s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/ament_index/resource_index/package_run_dependencies/human_description
+[0.266s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/ament_index/resource_index/parent_prefix_path/human_description
+[0.266s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/environment/ament_prefix_path.sh
+[0.266s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/environment/ament_prefix_path.dsv
+[0.266s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/environment/path.sh
+[0.266s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/environment/path.dsv
+[0.267s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/local_setup.bash
+[0.267s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/local_setup.sh
+[0.267s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/local_setup.zsh
+[0.267s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/local_setup.dsv
+[0.267s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/package.dsv
+[0.267s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/ament_index/resource_index/packages/human_description
+[0.268s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/cmake/human_descriptionConfig.cmake
+[0.268s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/cmake/human_descriptionConfig-version.cmake
+[0.268s] -- Installing: /home/fernanda/dev_ws/install/human_description/share/human_description/package.xml
+[0.270s] Invoked command in '/home/fernanda/dev_ws/build/human_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble /usr/bin/cmake --install /home/fernanda/dev_ws/build/human_description

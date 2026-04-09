@@ -1,0 +1,10 @@
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/uninstall.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/dt_sync_uninstall.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/dt_sync_node.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/test.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/edit_cache.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/rebuild_cache.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/list_install_components.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/install.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/install/local.dir
+/home/fernanda/dev_ws/build/dt_sync/CMakeFiles/install/strip.dir

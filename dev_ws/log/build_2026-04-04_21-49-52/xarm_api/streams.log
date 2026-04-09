@@ -1,0 +1,59 @@
+[0.029s] Invoking command in '/home/fernanda/dev_ws/build/xarm_api': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_api -- -j16 -l16
+[0.097s] [35m[1mConsolidate compiler generated dependencies of target test_robot_states[0m
+[0.097s] [35m[1mConsolidate compiler generated dependencies of target xarm_ros_client[0m
+[0.101s] [35m[1mConsolidate compiler generated dependencies of target xarm_ros_driver[0m
+[0.134s] [ 30%] Built target xarm_ros_client
+[0.134s] [ 30%] Built target test_robot_states
+[0.139s] [ 53%] Built target xarm_ros_driver
+[0.151s] [35m[1mConsolidate compiler generated dependencies of target test_xarm_ros_client[0m
+[0.152s] [35m[1mConsolidate compiler generated dependencies of target test_xarm_velo_move[0m
+[0.158s] [35m[1mConsolidate compiler generated dependencies of target xarm_driver_node[0m
+[0.176s] [ 69%] Built target test_xarm_velo_move
+[0.180s] [ 84%] Built target test_xarm_ros_client
+[0.193s] [100%] Built target xarm_driver_node
+[0.211s] Invoked command in '/home/fernanda/dev_ws/build/xarm_api' returned '0': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/fernanda/dev_ws/build/xarm_api -- -j16 -l16
+[0.213s] Invoking command in '/home/fernanda/dev_ws/build/xarm_api': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_api
+[0.224s] -- Install configuration: ""
+[0.225s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/environment/library_path.sh
+[0.225s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/environment/library_path.dsv
+[0.225s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/include
+[0.225s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/include/xarm_api
+[0.225s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/include/xarm_api/xarm_msgs.h
+[0.225s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/include/xarm_api/visibility_control.h
+[0.225s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/include/xarm_api/xarm_driver.h
+[0.225s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/include/xarm_api/xarm_ros_client.h
+[0.226s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/lib/libxarm_ros_driver.so
+[0.227s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/lib/libxarm_ros_client.so
+[0.227s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/lib/xarm_api/xarm_driver_node
+[0.228s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/lib/xarm_api/test_xarm_ros_client
+[0.229s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/lib/xarm_api/test_xarm_velo_move
+[0.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/lib/xarm_api/test_robot_states
+[0.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch
+[0.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch/_robot_driver.launch.py
+[0.230s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch/xarm5_driver.launch.py
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch/lib
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch/lib/robot_api_lib.py
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch/xarm7_driver.launch.py
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch/lite6_driver.launch.py
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch/uf850_driver.launch.py
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//launch/xarm6_driver.launch.py
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//config
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api//config/xarm_params.yaml
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/ament_index/resource_index/package_run_dependencies/xarm_api
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/ament_index/resource_index/parent_prefix_path/xarm_api
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/environment/ament_prefix_path.sh
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/environment/ament_prefix_path.dsv
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/environment/path.sh
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/environment/path.dsv
+[0.231s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/local_setup.bash
+[0.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/local_setup.sh
+[0.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/local_setup.zsh
+[0.232s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/local_setup.dsv
+[0.232s] -- Installing: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.dsv
+[0.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/ament_index/resource_index/packages/xarm_api
+[0.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/cmake/ament_cmake_export_libraries-extras.cmake
+[0.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/cmake/xarm_apiConfig.cmake
+[0.233s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/cmake/xarm_apiConfig-version.cmake
+[0.234s] -- Up-to-date: /home/fernanda/dev_ws/install/xarm_api/share/xarm_api/package.xml
+[0.236s] Invoked command in '/home/fernanda/dev_ws/build/xarm_api' returned '0': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/home/fernanda/dev_ws/install/xarm_api/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --install /home/fernanda/dev_ws/build/xarm_api

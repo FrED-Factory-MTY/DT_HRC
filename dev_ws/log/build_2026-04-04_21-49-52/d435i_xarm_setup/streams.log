@@ -1,0 +1,108 @@
+[0.076s] Invoking command in '/home/fernanda/dev_ws/build/d435i_xarm_setup': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/d435i_xarm_setup
+[0.141s] -- The C compiler identification is GNU 11.4.0
+[0.205s] -- The CXX compiler identification is GNU 11.4.0
+[0.215s] -- Detecting C compiler ABI info
+[0.289s] -- Detecting C compiler ABI info - done
+[0.296s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.296s] -- Detecting C compile features
+[0.297s] -- Detecting C compile features - done
+[0.299s] -- Detecting CXX compiler ABI info
+[0.380s] -- Detecting CXX compiler ABI info - done
+[0.393s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.393s] -- Detecting CXX compile features
+[0.393s] -- Detecting CXX compile features - done
+[0.397s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.591s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.745s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.825s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.838s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.858s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.880s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.916s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.992s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.995s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.087s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.118s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.164s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.176s] -- Looking for pthread.h
+[1.240s] -- Looking for pthread.h - found
+[1.240s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.310s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.310s] -- Found Threads: TRUE  
+[1.360s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.477s] -- Found tf2_geometry_msgs: 0.25.16 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[1.493s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.494s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[1.494s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.497s] -- Found object_recognition_msgs: 2.0.0 (/opt/ros/humble/share/object_recognition_msgs/cmake)
+[1.544s] -- Found xarm_msgs: 0.0.0 (/home/fernanda/dev_ws/install/xarm_msgs/share/xarm_msgs/cmake)
+[1.556s] -- Found xarm_api: 0.0.0 (/home/fernanda/dev_ws/install/xarm_api/share/xarm_api/cmake)
+[1.569s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.651s] -- Added test 'copyright' to check source files copyright and LICENSE
+[1.653s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.653s] -- Configured cppcheck include dirs: 
+[1.653s] -- Configured cppcheck exclude dirs and/or files: 
+[1.654s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[1.654s] -- Configured cpplint exclude dirs and/or files: 
+[1.655s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.655s] -- Added test 'lint_cmake' to check CMake code style
+[1.656s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.657s] -- Added test 'uncrustify' to check C / C++ code style
+[1.657s] -- Configured uncrustify additional arguments: 
+[1.658s] -- Added test 'xmllint' to check XML markup files
+[1.659s] -- Configuring done
+[1.678s] -- Generating done
+[1.685s] -- Build files have been written to: /home/fernanda/dev_ws/build/d435i_xarm_setup
+[1.696s] Invoked command in '/home/fernanda/dev_ws/build/d435i_xarm_setup' returned '0': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake /home/fernanda/dev_ws/src/xarm_ros2/xarm_vision/d435i_xarm_setup -DCMAKE_INSTALL_PREFIX=/home/fernanda/dev_ws/install/d435i_xarm_setup
+[1.698s] Invoking command in '/home/fernanda/dev_ws/build/d435i_xarm_setup': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/fernanda/dev_ws/build/d435i_xarm_setup -- -j16 -l16
+[1.747s] [ 16%] [32mBuilding CXX object CMakeFiles/findobj_grasp_xarm_api.dir/src/findobj_grasp_xarm_api.cpp.o[0m
+[1.748s] [ 33%] [32mBuilding CXX object CMakeFiles/tf_object_to_base.dir/src/tf_object_to_base.cpp.o[0m
+[1.750s] [ 50%] [32mBuilding CXX object CMakeFiles/findobj_grasp_moveit_planner.dir/src/findobj_grasp_moveit_planner.cpp.o[0m
+[7.820s] [ 66%] [32m[1mLinking CXX executable findobj_grasp_xarm_api[0m
+[8.308s] [ 83%] [32m[1mLinking CXX executable findobj_grasp_moveit_planner[0m
+[8.500s] [ 83%] Built target findobj_grasp_xarm_api
+[8.721s] [ 83%] Built target findobj_grasp_moveit_planner
+[9.486s] [100%] [32m[1mLinking CXX executable tf_object_to_base[0m
+[9.915s] [100%] Built target tf_object_to_base
+[9.925s] Invoked command in '/home/fernanda/dev_ws/build/d435i_xarm_setup' returned '0': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --build /home/fernanda/dev_ws/build/d435i_xarm_setup -- -j16 -l16
+[9.927s] Invoking command in '/home/fernanda/dev_ws/build/d435i_xarm_setup': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --install /home/fernanda/dev_ws/build/d435i_xarm_setup
+[9.933s] -- Install configuration: ""
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch/grasp_node_robot_moveit_planner.launch.py
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch/start_find_obj_2d.launch.py
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch/d435i_robot_auto_calib.launch.py
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch/d435i_robot_ork_linemod.launch.py
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch/d435i_findobj2d_robot_api.launch.py
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch/grasp_node_robot_api.launch.py
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch/publish_handeye_tf.launch.py
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//launch/d435i_findobj2d_robot_moveit_planner.launch.py
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//objects
+[9.934s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//objects/1.png
+[9.937s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//objects/2.png
+[9.937s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//config
+[9.937s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//config/xarm_rs_on_hand_calibration.calib
+[9.939s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//config/uf850_rs_on_hand_calibration.calib
+[9.939s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//config/lite_rs_on_hand_calibration.calib
+[9.939s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup//config/extra_robot_api_params.yaml
+[9.939s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/lib/d435i_xarm_setup/findobj_grasp_moveit_planner
+[9.941s] -- Set runtime path of "/home/fernanda/dev_ws/install/d435i_xarm_setup/lib/d435i_xarm_setup/findobj_grasp_moveit_planner" to ""
+[9.941s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/lib/d435i_xarm_setup/findobj_grasp_xarm_api
+[9.942s] -- Set runtime path of "/home/fernanda/dev_ws/install/d435i_xarm_setup/lib/d435i_xarm_setup/findobj_grasp_xarm_api" to ""
+[9.942s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/lib/d435i_xarm_setup/tf_object_to_base
+[9.944s] -- Set runtime path of "/home/fernanda/dev_ws/install/d435i_xarm_setup/lib/d435i_xarm_setup/tf_object_to_base" to ""
+[9.944s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/ament_index/resource_index/package_run_dependencies/d435i_xarm_setup
+[9.944s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/ament_index/resource_index/parent_prefix_path/d435i_xarm_setup
+[9.944s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/environment/ament_prefix_path.sh
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/environment/ament_prefix_path.dsv
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/environment/path.sh
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/environment/path.dsv
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/local_setup.bash
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/local_setup.sh
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/local_setup.zsh
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/local_setup.dsv
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/package.dsv
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/ament_index/resource_index/packages/d435i_xarm_setup
+[9.945s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/cmake/d435i_xarm_setupConfig.cmake
+[9.946s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/cmake/d435i_xarm_setupConfig-version.cmake
+[9.946s] -- Installing: /home/fernanda/dev_ws/install/d435i_xarm_setup/share/d435i_xarm_setup/package.xml
+[9.949s] Invoked command in '/home/fernanda/dev_ws/build/d435i_xarm_setup' returned '0': CMAKE_PREFIX_PATH=/home/fernanda/dev_ws/install/xarm_api:/home/fernanda/dev_ws/install/xarm_sdk:/home/fernanda/dev_ws/install/xarm_msgs:/home/fernanda/dev_ws/install/xarm_description:/home/fernanda/dev_ws/install/xarm_moveit_servo:/home/fernanda/dev_ws/install/hri_launch:/home/fernanda/dev_ws/install/safety_monitor:/home/fernanda/dev_ws/install/human_description:/home/fernanda/dev_ws/install/dt_sync:/home/fernanda/dev_ws/install/xarm_hrc_msgs:/home/fernanda/dev_ws/install/xarm_planner:/home/fernanda/dev_ws/install/xarm_moveit_config:/home/fernanda/dev_ws/install/xarm_gazebo:/home/fernanda/dev_ws/install/xarm_controller:/home/fernanda/vodom_ws/install/vodom_first:/home/fernanda/dev_ws/install/pose_estimator:/home/fernanda/dev_ws/install/uf_ros_lib:/home/fernanda/ws_moveit2/install/xarm_flask_control:/opt/ros/humble LD_LIBRARY_PATH=/home/fernanda/dev_ws/install/xarm_api/lib:/home/fernanda/dev_ws/install/xarm_sdk/lib:/home/fernanda/dev_ws/install/xarm_msgs/lib:/home/fernanda/dev_ws/install/xarm_moveit_servo/lib:/home/fernanda/dev_ws/install/xarm_hrc_msgs/lib:/home/fernanda/dev_ws/install/xarm_planner/lib:/home/fernanda/dev_ws/install/xarm_gazebo/lib:/home/fernanda/dev_ws/install/xarm_controller/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins /usr/bin/cmake --install /home/fernanda/dev_ws/build/d435i_xarm_setup

@@ -1,0 +1,210 @@
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:55:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ in namespace ‘[01m[Ksensor_msgs[m[K’ does not name a type
+   55 | _state(const sensor_msgs::[01;31m[Kmsg[m[K:JointState::SharedPtr msg)
+      |                           [01;31m[K^~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/joint_state.hpp:7[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:2[m[K:
+[01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K‘[01m[Ksensor_msgs::msg[m[K’ declared here
+   31 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:55:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K,[m[K’ or ‘[01m[K...[m[K’ before ‘[01m[K:[m[K’ token
+   55 | ate(const sensor_msgs::msg[01;31m[K:[m[KJointState::SharedPtr msg)
+      |                           [01;31m[K^[m[K
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In constructor ‘[01m[KSafetyMonitorNode::SafetyMonitorNode()[m[K’:
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:32:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kmarker_pub[m[K’ was not declared in this scope; did you mean ‘[01m[Kmarker_pub_[m[K’?
+   32 |         [01;31m[Kmarker_pub[m[K=create_publisher<visualization_msgs::msg::MarkerArray>(
+      |         [01;31m[K^~~~~~~~~~[m[K
+      |         [32m[Kmarker_pub_[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:35:69:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KSafetyMonitorNode::create_subscription<sensor_msgs::msg::JointState>(const char [19], int)[m[K’
+   35 | [01;31m[Kiption<sensor_msgs::msg::JointState>([m[K
+      | [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+
+   36 | [01;31m[K,10[m[K
+      | [01;31m[K~~~[m[K                                  
+
+   37 | 
+      |                                      
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+  219 |   [01;36m[Kcreate_subscription[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:35:69:[m[K [01;36m[Knote: [m[K  candidate expects 5 arguments, 2 provided
+   35 | [01;36m[Kiption<sensor_msgs::msg::JointState>([m[K
+      | [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+
+   36 | [01;36m[K,10[m[K
+      | [01;36m[K~~~[m[K                                  
+
+   37 | 
+      |                                      
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:41:85:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K;[m[K’ token
+   41 | an_state,this,std::placeholders::_1)[01;31m[K;[m[K
+      |                                     [01;31m[K^[m[K
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:39:69:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K([m[K’
+   39 | iption<sensor_msgs::msg::JointState>[01;36m[K([m[K
+      |                                     [01;36m[K^[m[K
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kvoid SafetyMonitorNode::on_robot_state(sensor_msgs::msg::JointState_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:52:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_robot[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_robot_[m[K’?
+   52 |         [01;31m[Klatest_robot[m[K=msg;
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+      |         [32m[Klatest_robot_[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kvoid SafetyMonitorNode::on_human_state(int)[m[K’:
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:57:9:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_human[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_human_[m[K’?
+   57 |         [01;31m[Klatest_human[m[K=msg;
+      |         [01;31m[K^~~~~~~~~~~~[m[K
+      |         [32m[Klatest_human_[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:57:22:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsg[m[K’ was not declared in this scope
+   57 |         latest_human=[01;31m[Kmsg[m[K;
+      |                      [01;31m[K^~~[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:57:22:[m[K [01;36m[Knote: [m[Ksuggested alternatives:
+In file included from [01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/duration.hpp:7[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/duration.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_interfaces/node_graph_interface.hpp:32[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:42[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kbuiltin_interfaces::msg[m[K’
+   27 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/set_parameters_result.hpp:7[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/qos_overriding_options.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription_options.hpp:30[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:45[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Krcl_interfaces::msg[m[K’
+   27 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/detail/metrics_message__struct.hpp:23[m[K,
+                 from [01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/metrics_message.hpp:7[m[K,
+                 from [01m[K/opt/ros/humble/include/libstatistics_collector/libstatistics_collector/collector/generate_statistics_message.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/topic_statistics/subscription_topic_statistics.hpp:23[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/subscription.hpp:50[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstatistics_msgs::msg[m[K’
+   27 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__struct.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/joint_state.hpp:7[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:2[m[K:
+[01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/header__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kstd_msgs::msg[m[K’
+   31 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/joint_state.hpp:7[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:2[m[K:
+[01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/joint_state__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Ksensor_msgs::msg[m[K’
+   31 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/risk_level.hpp:7[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:3[m[K:
+[01m[K/home/fernanda/dev_ws/install/xarm_hrc_msgs/include/xarm_hrc_msgs/xarm_hrc_msgs/msg/detail/risk_level__struct.hpp:31:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kxarm_hrc_msgs::msg[m[K’
+   31 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/pose__struct.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__struct.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/marker_array.hpp:7[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:5[m[K:
+[01m[K/opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/point__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kgeometry_msgs::msg[m[K’
+   27 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+In file included from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker__struct.hpp:35[m[K,
+                 from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/marker_array__struct.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/marker_array.hpp:7[m[K,
+                 from [01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:5[m[K:
+[01m[K/opt/ros/humble/include/visualization_msgs/visualization_msgs/msg/detail/uv_coordinate__struct.hpp:27:11:[m[K [01;36m[Knote: [m[K  ‘[01m[Kvisualization_msgs::msg[m[K’
+   27 | namespace [01;36m[Kmsg[m[K
+      |           [01;36m[K^~~[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kdouble SafetyMonitorNode::capsule_distance(const Capsule&, const Capsule&)[m[K’:
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:63:16:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdy[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+   63 |         double [01;35m[Kdy[m[K=a.y-b.y;
+      |                [01;35m[K^~[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kstd::vector<Capsule> SafetyMonitorNode::build_human_capsules()[m[K’:
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:84:14:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_human[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_human_[m[K’?
+   84 |         if (![01;31m[Klatest_human[m[K) return {};
+      |              [01;31m[K^~~~~~~~~~~~[m[K
+      |              [32m[Klatest_human_[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ before ‘[01m[K{[m[K’ token
+   91 |             [01;31m[K{[m[K"head", 0.0, 1.0, 1.7, 0.11, 0.10},
+      |             [01;31m[K^[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:85:15:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   85 |         return[01;36m[K{[m[K
+      |               [01;36m[K^[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:13:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K{[m[K’ token
+   91 |             [01;31m[K{[m[K"head", 0.0, 1.0, 1.7, 0.11, 0.10},
+      |             [01;31m[K^[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:14:[m[K [01;35m[Kwarning: [m[Kleft operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   91 |             {[01;35m[K"head"[m[K, 0.0, 1.0, 1.7, 0.11, 0.10},
+      |              [01;35m[K^~~~~~[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:27:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   91 |             {"head", 0.0, [01;35m[K1.0[m[K, 1.7, 0.11, 0.10},
+      |                           [01;35m[K^~~[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:32:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   91 |        {"head", 0.0, 1.0, [01;35m[K1.7[m[K, 0.11, 0.10},
+      |                           [01;35m[K^~~[m[K
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:37:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   91 |   {"head", 0.0, 1.0, 1.7, [01;35m[K0.11[m[K, 0.10},
+      |                           [01;35m[K^~~~[m[K
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:43:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+   91 |  {"head", 0.0, 1.0, 1.7, 0.11, [01;35m[K0.10[m[K},
+      |                                [01;35m[K^~~~[m[K
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[K}[m[K’ token
+   91 |  {"head", 0.0, 1.0, 1.7, 0.11, 0.10[01;31m[K}[m[K,
+      |                                    [01;31m[K^[m[K
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:47:[m[K [01;35m[Kwarning: [m[Kright operand of comma operator has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:91:48:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K,[m[K’ token
+   91 |  {"head", 0.0, 1.0, 1.7, 0.11, 0.10}[01;31m[K,[m[K
+      |                                     [01;31m[K^[m[K
+
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:92:9:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[K}[m[K’ token
+   92 |         [01;31m[K}[m[K;
+      |         [01;31m[K^[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:[m[K In member function ‘[01m[Kvoid SafetyMonitorNode::evaluate_safety()[m[K’:
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:97:14:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_robot[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_robot_[m[K’?
+   97 |         if (![01;31m[Klatest_robot[m[K || !latest_human) return;
+      |              [01;31m[K^~~~~~~~~~~~[m[K
+      |              [32m[Klatest_robot_[m[K
+[01m[K/home/fernanda/dev_ws/src/hrc_dt/safety_monitor/src/safety_monitor_node.cpp:97:31:[m[K [01;31m[Kerror: [m[K‘[01m[Klatest_human[m[K’ was not declared in this scope; did you mean ‘[01m[Klatest_human_[m[K’?
+   97 |     if (!latest_robot || ![01;31m[Klatest_human[m[K) return;
+      |                           [01;31m[K^~~~~~~~~~~~[m[K
+      |                           [32m[Klatest_human_[m[K
+gmake[2]: *** [CMakeFiles/safety_monitor_node.dir/build.make:76: CMakeFiles/safety_monitor_node.dir/src/safety_monitor_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/safety_monitor_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
